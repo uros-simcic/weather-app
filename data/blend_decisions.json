@@ -1,38 +1,38 @@
 {
-  "temperature_2m|unknown-horizon": "weighted_mean_p3",
+  "temperature_2m|unknown-horizon": "lightgbm_blend",
   "temperature_2m|member_mae": {
-    "italia_meteo_arpae_icon_2i": 1.0697,
-    "icon_d2": 1.0819,
-    "icon_eu": 0.9157,
-    "ecmwf_ifs025": 0.5201,
-    "gfs_seamless": 1.2111,
-    "geosphere_arome_austria": 1.5348
+    "italia_meteo_arpae_icon_2i": 1.0916,
+    "icon_d2": 1.0849,
+    "icon_eu": 0.9508,
+    "ecmwf_ifs025": 0.5268,
+    "gfs_seamless": 1.2659,
+    "geosphere_arome_austria": 1.6103
   },
-  "relative_humidity_2m|unknown-horizon": "weighted_mean_p3",
+  "relative_humidity_2m|unknown-horizon": "lightgbm_blend",
   "relative_humidity_2m|member_mae": {
-    "italia_meteo_arpae_icon_2i": 8.2633,
-    "icon_d2": 7.886,
-    "icon_eu": 6.2674,
-    "ecmwf_ifs025": 3.3668,
-    "gfs_seamless": 8.0546,
-    "geosphere_arome_austria": 9.7601
+    "italia_meteo_arpae_icon_2i": 8.395,
+    "icon_d2": 7.8934,
+    "icon_eu": 6.3941,
+    "ecmwf_ifs025": 3.3982,
+    "gfs_seamless": 8.152,
+    "geosphere_arome_austria": 9.9148
   },
-  "wind_speed_10m|unknown-horizon": "lightgbm_blend",
+  "wind_speed_10m|unknown-horizon": "weighted_mean_p3",
   "wind_speed_10m|member_mae": {
-    "italia_meteo_arpae_icon_2i": 3.0917,
-    "icon_d2": 2.8888,
-    "icon_eu": 3.1305,
-    "ecmwf_ifs025": 1.9492,
-    "gfs_seamless": 3.0517,
-    "geosphere_arome_austria": 3.1092
+    "italia_meteo_arpae_icon_2i": 3.084,
+    "icon_d2": 2.8484,
+    "icon_eu": 3.115,
+    "ecmwf_ifs025": 1.9137,
+    "gfs_seamless": 3.1031,
+    "geosphere_arome_austria": 3.1188
   },
-  "precipitation|unknown-horizon": "lightgbm_blend",
+  "precipitation|unknown-horizon": "weighted_mean_p3",
   "precipitation|member_mae": {
-    "italia_meteo_arpae_icon_2i": 0.1841,
-    "icon_d2": 0.1688,
-    "icon_eu": 0.1314,
-    "ecmwf_ifs025": 0.0923,
-    "gfs_seamless": 0.1559,
-    "geosphere_arome_austria": 0.1951
+    "italia_meteo_arpae_icon_2i": 0.1826,
+    "icon_d2": 0.1705,
+    "icon_eu": 0.1324,
+    "ecmwf_ifs025": 0.0892,
+    "gfs_seamless": 0.1555,
+    "geosphere_arome_austria": 0.1956
   }
 }

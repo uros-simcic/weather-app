@@ -9,11 +9,12 @@ Scores use overlapping forecast and observation hours, with at least four requir
 ## relative_humidity_2m
 
 - days scored: **26**
-- mean MAE: **5.50**
-- mean range error: **-3.95** (negative = forecast too flat)
+- mean MAE: **5.81**
+- mean range error: **-3.18** (negative = forecast too flat)
 
 | date | n_hours | mae | forecast_range | observed_range | range_error |
 |---|---|---|---|---|---|
+| 2026-12-04 | 4 | 12.485 | 27.2 | 25.5 | 1.7 |
 | 2026-11-30 | 4 | 4.297 | 16.19 | 8.5 | 7.69 |
 | 2026-11-29 | 5 | 5.89 | 13.65 | 21.5 | -7.85 |
 | 2026-11-28 | 5 | 1.854 | 20.13 | 21.5 | -1.37 |
@@ -39,16 +40,16 @@ Scores use overlapping forecast and observation hours, with at least four requir
 | 2026-11-07 | 8 | 12.33 | 10.73 | 32.5 | -21.77 |
 | 2026-11-06 | 5 | 5.822 | 25.33 | 41.0 | -15.67 |
 | 2026-11-05 | 6 | 8.947 | 20.73 | 42.0 | -21.27 |
-| 2026-11-04 | 6 | 4.427 | 11.11 | 29.5 | -18.39 |
 
 ## temperature_2m
 
 - days scored: **26**
-- mean MAE: **0.88**
-- mean range error: **-1.12** (negative = forecast too flat)
+- mean MAE: **0.94**
+- mean range error: **-1.28** (negative = forecast too flat)
 
 | date | n_hours | mae | forecast_range | observed_range | range_error |
 |---|---|---|---|---|---|
+| 2026-12-04 | 4 | 2.468 | 2.59 | 10.3 | -7.71 |
 | 2026-11-30 | 4 | 0.645 | 2.59 | 3.15 | -0.56 |
 | 2026-11-29 | 5 | 0.964 | 4.51 | 6.05 | -1.54 |
 | 2026-11-28 | 5 | 0.674 | 5.5 | 6.9 | -1.4 |
@@ -74,16 +75,16 @@ Scores use overlapping forecast and observation hours, with at least four requir
 | 2026-11-07 | 8 | 0.919 | 1.76 | 3.35 | -1.59 |
 | 2026-11-06 | 5 | 1.448 | 6.53 | 10.05 | -3.52 |
 | 2026-11-05 | 6 | 1.903 | 5.83 | 10.2 | -4.37 |
-| 2026-11-04 | 6 | 0.847 | 3.84 | 7.4 | -3.56 |
 
 ## wind_speed_10m
 
 - days scored: **26**
 - mean MAE: **4.38**
-- mean range error: **-0.09** (negative = forecast too flat)
+- mean range error: **+0.06** (negative = forecast too flat)
 
 | date | n_hours | mae | forecast_range | observed_range | range_error |
 |---|---|---|---|---|---|
+| 2026-12-04 | 4 | 6.853 | 3.4 | 6.5 | -3.1 |
 | 2026-11-30 | 4 | 8.518 | 3.85 | 3.5 | 0.35 |
 | 2026-11-29 | 5 | 6.306 | 10.96 | 10.0 | 0.96 |
 | 2026-11-28 | 5 | 6.452 | 7.26 | 3.0 | 4.26 |
@@ -109,4 +110,3 @@ Scores use overlapping forecast and observation hours, with at least four requir
 | 2026-11-07 | 8 | 9.415 | 8.67 | 7.5 | 1.17 |
 | 2026-11-06 | 5 | 5.688 | 8.72 | 13.0 | -4.28 |
 | 2026-11-05 | 6 | 5.663 | 5.65 | 10.0 | -4.35 |
-| 2026-11-04 | 6 | 6.767 | 5.0 | 12.0 | -7.0 |

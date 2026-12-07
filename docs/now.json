@@ -1,14 +1,16 @@
 {
-  "measured_at": "2026-12-07T17:01:00+01:00",
-  "observed_at": null,
-  "t": null,
-  "rh": null,
-  "wind_kmh": null,
-  "wind_dir": null,
+  "measured_at": "2026-12-07T23:51:00+01:00",
+  "observed_at": "2026-12-07T23:40:00+01:00",
+  "t": 0.3,
+  "rh": 78.0,
+  "wind_kmh": 4.0,
+  "wind_dir": 120.0,
   "icon": "sun",
   "uv": 0,
-  "source": "model_fallback",
-  "stations_used": [],
+  "source": "stations",
+  "stations_used": [
+    "NOVA_GORICA"
+  ],
   "hail": {
     "status": "none"
   }

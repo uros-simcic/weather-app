@@ -1,18 +1,14 @@
 {
-  "measured_at": "2026-12-07T10:13:00+01:00",
-  "observed_at": "2026-12-07T10:00:00+01:00",
-  "t": 2.6,
-  "rh": 71.0,
-  "wind_kmh": 5.0,
-  "wind_dir": 110.0,
-  "icon": "partly",
-  "uv": 1,
-  "source": "stations",
-  "stations_used": [
-    "BILJE",
-    "NOVA_GORICA",
-    "VEDRIJAN"
-  ],
+  "measured_at": "2026-12-07T17:01:00+01:00",
+  "observed_at": null,
+  "t": null,
+  "rh": null,
+  "wind_kmh": null,
+  "wind_dir": null,
+  "icon": "sun",
+  "uv": 0,
+  "source": "model_fallback",
+  "stations_used": [],
   "hail": {
     "status": "none"
   }

@@ -8,9 +8,9 @@ Scores use overlapping forecast and observation hours, with at least four requir
 
 ## relative_humidity_2m
 
-- days scored: **21**
-- mean MAE: **5.88**
-- mean range error: **-1.73** (negative = forecast too flat)
+- days scored: **20**
+- mean MAE: **5.48**
+- mean range error: **-0.53** (negative = forecast too flat)
 
 | date | n_hours | mae | forecast_range | observed_range | range_error |
 |---|---|---|---|---|---|
@@ -34,13 +34,12 @@ Scores use overlapping forecast and observation hours, with at least four requir
 | 2026-11-17 | 5 | 5.634 | 17.12 | 3.5 | 13.62 |
 | 2026-11-16 | 6 | 4.485 | 16.33 | 17.5 | -1.17 |
 | 2026-11-15 | 7 | 14.089 | 21.16 | 21.5 | -0.34 |
-| 2026-11-14 | 6 | 13.772 | 25.46 | 51.0 | -25.54 |
 
 ## temperature_2m
 
-- days scored: **21**
-- mean MAE: **0.90**
-- mean range error: **-1.26** (negative = forecast too flat)
+- days scored: **20**
+- mean MAE: **0.86**
+- mean range error: **-1.10** (negative = forecast too flat)
 
 | date | n_hours | mae | forecast_range | observed_range | range_error |
 |---|---|---|---|---|---|
@@ -64,13 +63,12 @@ Scores use overlapping forecast and observation hours, with at least four requir
 | 2026-11-17 | 5 | 0.498 | 2.53 | 2.1 | 0.43 |
 | 2026-11-16 | 6 | 0.582 | 5.11 | 5.1 | 0.01 |
 | 2026-11-15 | 7 | 1.614 | 6.26 | 9.1 | -2.84 |
-| 2026-11-14 | 6 | 1.782 | 5.85 | 10.4 | -4.55 |
 
 ## wind_speed_10m
 
-- days scored: **21**
-- mean MAE: **4.36**
-- mean range error: **-0.57** (negative = forecast too flat)
+- days scored: **20**
+- mean MAE: **4.33**
+- mean range error: **-0.19** (negative = forecast too flat)
 
 | date | n_hours | mae | forecast_range | observed_range | range_error |
 |---|---|---|---|---|---|
@@ -94,4 +92,3 @@ Scores use overlapping forecast and observation hours, with at least four requir
 | 2026-11-17 | 5 | 1.35 | 1.86 | 4.0 | -2.14 |
 | 2026-11-16 | 6 | 2.227 | 4.6 | 2.0 | 2.6 |
 | 2026-11-15 | 7 | 3.054 | 8.12 | 3.5 | 4.62 |
-| 2026-11-14 | 6 | 4.862 | 2.94 | 11.0 | -8.06 |

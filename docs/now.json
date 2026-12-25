@@ -1,15 +1,14 @@
 {
-  "measured_at": "2026-12-25T17:49:00+01:00",
-  "observed_at": "2026-12-25T17:40:00+01:00",
-  "t": 7.7,
-  "rh": 88.5,
-  "wind_kmh": 5.0,
-  "wind_dir": 98.0,
-  "icon": "partly",
+  "measured_at": "2026-12-25T22:28:00+01:00",
+  "observed_at": "2026-12-25T22:20:00+01:00",
+  "t": 7.8,
+  "rh": 82.0,
+  "wind_kmh": 3.0,
+  "wind_dir": 76.0,
+  "icon": "cloud",
   "uv": 0,
   "source": "stations",
   "stations_used": [
-    "BILJE",
     "NOVA_GORICA"
   ],
   "hail": {

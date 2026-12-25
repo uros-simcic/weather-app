@@ -1,8 +1,8 @@
 {
-  "measured_at": "2026-12-25T03:39:00+01:00",
+  "measured_at": "2026-12-25T03:43:00+01:00",
   "observed_at": "2026-12-25T03:30:00+01:00",
-  "t": 2.8,
-  "rh": 94.5,
+  "t": 3.2,
+  "rh": 92.0,
   "wind_kmh": 3.0,
   "wind_dir": 97.0,
   "icon": "cloud",
@@ -10,7 +10,8 @@
   "source": "stations",
   "stations_used": [
     "BILJE",
-    "NOVA_GORICA"
+    "NOVA_GORICA",
+    "VEDRIJAN"
   ],
   "hail": {
     "status": "none"

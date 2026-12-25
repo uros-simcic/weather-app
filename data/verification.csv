@@ -422,3 +422,6 @@ date,variable,n_hours,mae,forecast_range,observed_range,range_error
 2026-12-23,relative_humidity_2m,7,7.164,32.46,21.5,10.96
 2026-12-23,temperature_2m,7,1.21,8.55,6.35,2.2
 2026-12-23,wind_speed_10m,7,1.984,6.25,2.5,3.75
+2026-12-24,relative_humidity_2m,8,8.195,23.11,17.5,5.61
+2026-12-24,temperature_2m,8,0.844,6.31,5.7,0.61
+2026-12-24,wind_speed_10m,8,1.284,5.8,4.5,1.3

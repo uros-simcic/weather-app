@@ -35,12 +35,20 @@ def latlon_to_px(lat, lon, size):
 def fetch_latest_inca(now_dt):
     """5-min cadence but published with a lag (verified ~2h) — step back to find it."""
     base = now_dt - timedelta(minutes=now_dt.minute % 5, seconds=now_dt.second)
+    transport_failures = 0
     for steps_back in range(48):  # covers several hours of possible lag
         bucket = base - timedelta(minutes=5 * steps_back)
         ts = bucket.strftime("%Y%m%d-%H%M")
         url = HAIL_INCA_URL_TEMPLATE.format(timestamp=ts)
         try:
             resp = requests.get(url, timeout=20)
+            transport_failures = 0
+        except (requests.Timeout, requests.ConnectionError):
+            transport_failures += 1
+            if transport_failures >= 3:
+                print("ARSO hail: three consecutive connection failures", file=sys.stderr)
+                return None
+            continue
         except requests.RequestException as e:
             print(f"inca: request failed ({e})", file=sys.stderr)
             continue

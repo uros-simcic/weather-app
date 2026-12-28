@@ -701,8 +701,8 @@ async function loadAndRender() {
     // Without this an outage froze now.json and hours-old readings kept being
     // presented as current, with no banner and a live-ticking header clock.
     const measuredAge = (Date.now() - parseMeasuredAt(now.measured_at)) / 60000;
-    if (Number.isFinite(measuredAge) && measuredAge > 120) {
-      throw new Error('now.json is ' + Math.round(measuredAge) + ' min old');
+    if (!Number.isFinite(measuredAge) || measuredAge < 0 || measuredAge > 120) {
+      throw new Error('now.json publication time is invalid, in the future, or stale');
     }
   } catch (e) {
     console.error('now.json unusable, falling back to the current forecast block', e);

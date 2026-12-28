@@ -57,6 +57,43 @@ test('missing readings and no current forecast block do not invent current condi
   assert.equal(ctx.rendered, null);
 });
 
+test('unverifiable and future publication times use the forecast fallback', async () => {
+  const clock = 1800000000000;
+  for (const measured_at of [undefined, null, '', 'bad', 42, {},
+    new Date(clock + 60000).toISOString()]) {
+    const ctx = app();
+    vm.runInContext('Date.now = () => 1800000000000', ctx);
+    const forecast = { blocks: [{ start: new Date(clock - 60000).toISOString(),
+      end: new Date(clock + 60000).toISOString(), t: 14, icon: 'cloud' }] };
+    ctx.fetchJson = async (name) => ({ value: name === 'forecast.json' ? forecast :
+      { measured_at, t: 10, source: 'stations' } });
+    await ctx.loadAndRender();
+    assert.equal(ctx.rendered.t, 14);
+    assert.equal(ctx.currentConditionsLabel(ctx.rendered), 'danes');
+  }
+});
+
+test('fresh readings and the exact 120-minute boundary remain usable', async () => {
+  const clock = 1800000000000;
+  for (const age of [0, 120]) {
+    const ctx = app();
+    vm.runInContext('Date.now = () => 1800000000000', ctx);
+    ctx.fetchJson = async (name) => ({ value: name === 'forecast.json' ? {} :
+      { measured_at: new Date(clock - age * 60000).toISOString(), t: 10, source: 'stations' } });
+    await ctx.loadAndRender();
+    assert.equal(ctx.rendered.t, 10);
+    assert.equal(ctx.rendered.source, 'stations');
+  }
+});
+
+test('an invalid publication time and no current forecast block render no current conditions', async () => {
+  const ctx = app();
+  ctx.fetchJson = async (name) => ({ value: name === 'forecast.json' ? { days: [] } :
+    { measured_at: 'bad', t: 10, source: 'stations' } });
+  await ctx.loadAndRender();
+  assert.equal(ctx.rendered, null);
+});
+
 (async () => {
   for (const { name, run } of tests) {
     await run();

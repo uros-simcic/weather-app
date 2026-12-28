@@ -69,16 +69,24 @@ def fetch_arso_stations(now_dt):
     now_utc = datetime.now(timezone.utc)
     base = now_utc.replace(second=0, microsecond=0) - timedelta(minutes=now_utc.minute % 10)
     data = None
+    transport_failures = 0
     for steps_back in range(12):  # 2h of genuine tolerance; real lag is ~10 min
         bucket = base - timedelta(minutes=10 * steps_back)
         url = ARSO_OBS_URL_TEMPLATE.format(timestamp=bucket.strftime("%Y%m%d-%H%M"))
         try:
             resp = requests.get(url, timeout=20)
+            transport_failures = 0
             if resp.status_code == 404:
                 continue
             resp.raise_for_status()
             data = resp.json()
             break
+        except (requests.Timeout, requests.ConnectionError):
+            transport_failures += 1
+            if transport_failures >= 3:
+                print("ARSO observations: three consecutive connection failures", file=sys.stderr)
+                return {}
+            continue
         except (requests.RequestException, ValueError) as e:
             print(f"arso obs: request failed ({e})", file=sys.stderr)
     if data is None:
@@ -363,7 +371,34 @@ def current_hour_icon_uv(now_dt):
     return "cloud", 0
 
 
+def _recent_station_output(now_dt):
+    """Retain a complete observation only inside the station freshness window."""
+    try:
+        with open(NOW_PATH) as handle:
+            prior = json.load(handle)
+        if prior["source"] != "stations":
+            return False
+        for field, variable in (("t", "temperature_2m"), ("rh", "relative_humidity_2m")):
+            value = prior[field]
+            low, high = SANITY_BOUNDS[variable]
+            if type(value) not in (int, float) or not low <= value <= high:
+                return False
+        measured = datetime.fromisoformat(prior["measured_at"])
+        observed = datetime.fromisoformat(prior["observed_at"])
+        if measured.tzinfo is None or observed.tzinfo is None:
+            return False
+        now = now_dt.replace(tzinfo=ZoneInfo(TIMEZONE)).astimezone(timezone.utc)
+        return now - timedelta(minutes=STALE_MINUTES) <= observed <= measured <= now
+    except (OSError, KeyError, TypeError, ValueError, OverflowError, RecursionError):
+        return False
+
+
 def write_now_json(now_dt, zdaj, stations_used, hourly=None, *, observed_at=None):
+    if (not stations_used or observed_at is None or
+            zdaj.get("temperature_2m") is None or zdaj.get("relative_humidity_2m") is None):
+        if _recent_station_output(now_dt):
+            print("Keeping the last recent station reading and its original times", file=sys.stderr)
+            return
     icon, uv = None, None
     if hourly is not None:
         code = _model_at(hourly, "weather_code", now_dt)
@@ -416,7 +451,7 @@ def main():
         # FVG stays out of the live figure: its feed carries a 24h no-republish
         # clause, so it is training and backtest only.
         zdaj, stations_used, latest_obs_time = compute_zdaj(now_dt, {**arso, **pws})
-        hourly = fetch_model_hourly(now_dt)
+        hourly = fetch_model_hourly(now_dt) if stations_used else None
         zdaj = apply_lag_correction(zdaj, latest_obs_time, now_dt, hourly)
         write_now_json(now_dt, zdaj, stations_used, hourly, observed_at=latest_obs_time)
         print(f"zdaj: {zdaj} from {stations_used} (obs {latest_obs_time})")

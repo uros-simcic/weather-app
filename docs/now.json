@@ -1,11 +1,11 @@
 {
-  "measured_at": "2026-12-30T02:53:00+01:00",
-  "observed_at": "2026-12-30T02:40:00+01:00",
-  "t": 5.5,
-  "rh": 84.0,
-  "wind_kmh": 3.0,
-  "wind_dir": 53.0,
-  "icon": "cloud",
+  "measured_at": "2026-12-30T03:08:00+01:00",
+  "observed_at": "2026-12-30T03:00:00+01:00",
+  "t": 5.6,
+  "rh": 83.0,
+  "wind_kmh": 4.0,
+  "wind_dir": 100.0,
+  "icon": "rain",
   "uv": 0,
   "source": "stations",
   "stations_used": [

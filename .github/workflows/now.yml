@@ -2,15 +2,17 @@ name: now
 
 on:
   schedule:
-    # Asking for every 15 min to get every 30. GitHub drops scheduled runs on
-    # free runners under load: at */30 the measured median gap between real
-    # runs was 121 min, against the 120 min at which app.js declares now.json
-    # stale — so more often than not the page fell back to a forecast block.
-    - cron: "7,22,37,52 * * * *"
+    # Hourly backup; the independent Worker dispatches every 15 minutes.
+    # Apply this reduction only after the external timer passes live validation.
+    - cron: "42 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: weather-now-publisher
+  cancel-in-progress: false
 
 jobs:
   now:

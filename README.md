@@ -59,3 +59,41 @@ saves measurements for comparison. The static website displays these updates
 through GitHub Pages.
 
 Data: Open-Meteo (CC BY 4.0) · ARSO · ARPA FVG · GeoSphere Austria
+
+## Observation publishing
+
+The primary observation timer is the cron-only Cloudflare Worker in
+`ops/weather-publisher.mjs`. Its UTC schedule is `7,22,37,52 * * * *`.
+It dispatches `now.yml` on `master`; GitHub Actions fetches and publishes
+the data. GitHub's hourly schedule remains a backup. Neither timer is a
+guarantee of availability: check the deployed observation time and Sentinel.
+
+Deploy through the Cloudflare dashboard without installing a CLI:
+- Use Workers Free only. Confirm one free cron slot and quota headroom.
+  Do not enable a paid plan, paid bindings, a trial or automatic upgrades.
+- Create `weather-app-publisher` from the exact reviewed module.
+  Disable workers.dev and preview URLs; add no domain, route or HTTP handler.
+- Set `PUBLISH_ENABLED=false` initially. Add the UTC cron above.
+- Store `GITHUB_DISPATCH_TOKEN` as a Worker secret. Use a fine-grained token
+  limited to `uros-simcic/weather-app`, Actions: write, and automatic
+  Metadata: read, expiring within 90 days. No Contents permission is needed.
+  Actions: write can trigger other workflows in this repository too.
+  Enter the credential directly in the dashboard, never in code or logs.
+- Confirm Workers Free in the account before enabling `PUBLISH_ENABLED=true`.
+  The configured cadence is 96 dispatch attempts per day, with no retries.
+  Keep standard public GitHub-hosted runners and create no artifacts or caches.
+- Verify four consecutive cron executions, successful publisher runs and
+  deployments, fresh `now.json`, and a passing Sentinel monitor.
+  Keep the original GitHub cadence until this check passes.
+- Review 24 hours of run history for missed updates. Inspect dispatch errors
+  in Cloudflare's invocation results; HTTP acceptance alone is not publishing
+  success. Review token expiry before 90 days and replace it before expiry.
+
+To stop external dispatches, set `PUBLISH_ENABLED=false` and disable the
+Worker cron. The GitHub backup remains available. Revoke the dispatch token
+if it may be exposed. A token expiration, quota exhaustion or provider outage
+must stop dispatching rather than cause a paid upgrade.
+
+Local checks require only installed Node.js:
+`node tests/test_current_conditions.cjs` and
+`node --test tests/test_weather_publisher.cjs`.

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:21:25.250030+01:00",
+  "generated_at": "2026-12-30T03:56:26.389827+01:00",
   "coords": {
     "lat": 45.997,
     "lon": 13.526,
@@ -7,19 +7,19 @@
   },
   "sun": {
     "sunrise": "07:47",
-    "sunset": "16:28"
+    "sunset": "16:29"
   },
   "blocks": [
     {
-      "start": "2026-12-29T00:00:00+01:00",
-      "end": "2026-12-29T03:00:00+01:00",
+      "start": "2026-12-30T00:00:00+01:00",
+      "end": "2026-12-30T03:00:00+01:00",
       "label": "00-03",
-      "icon": "sun",
-      "t": 2,
-      "rh": 91,
+      "icon": "cloud",
+      "t": 7,
+      "rh": 89,
       "uv": 0,
-      "wind_kmh": 6,
-      "wind_dir": 50,
+      "wind_kmh": 4,
+      "wind_dir": 53,
       "precip_mm": 0.0,
       "drops": 0,
       "members_used": [
@@ -32,15 +32,15 @@
       ]
     },
     {
-      "start": "2026-12-29T03:00:00+01:00",
-      "end": "2026-12-29T06:00:00+01:00",
+      "start": "2026-12-30T03:00:00+01:00",
+      "end": "2026-12-30T06:00:00+01:00",
       "label": "03-06",
-      "icon": "cloud",
-      "t": 2,
+      "icon": "rain",
+      "t": 6,
       "rh": 92,
       "uv": 0,
-      "wind_kmh": 6,
-      "wind_dir": 48,
+      "wind_kmh": 4,
+      "wind_dir": 58,
       "precip_mm": 0.0,
       "drops": 0,
       "members_used": [
@@ -53,16 +53,16 @@
       ]
     },
     {
-      "start": "2026-12-29T06:00:00+01:00",
-      "end": "2026-12-29T09:00:00+01:00",
+      "start": "2026-12-30T06:00:00+01:00",
+      "end": "2026-12-30T09:00:00+01:00",
       "label": "06-09",
       "icon": "cloud",
-      "t": 2,
-      "rh": 88,
+      "t": 6,
+      "rh": 93,
       "uv": 0,
-      "wind_kmh": 7,
-      "wind_dir": 49,
-      "precip_mm": 0.0,
+      "wind_kmh": 4,
+      "wind_dir": 63,
+      "precip_mm": 0.1,
       "drops": 0,
       "members_used": [
         "italia_meteo_arpae_icon_2i",
@@ -74,80 +74,17 @@
       ]
     },
     {
-      "start": "2026-12-29T09:00:00+01:00",
-      "end": "2026-12-29T12:00:00+01:00",
+      "start": "2026-12-30T09:00:00+01:00",
+      "end": "2026-12-30T12:00:00+01:00",
       "label": "09-12",
-      "icon": "cloud",
+      "icon": "rain",
       "t": 7,
-      "rh": 74,
-      "uv": 1,
-      "wind_kmh": 6,
-      "wind_dir": 51,
-      "precip_mm": 0.0,
-      "drops": 0,
-      "members_used": [
-        "italia_meteo_arpae_icon_2i",
-        "icon_d2",
-        "icon_eu",
-        "ecmwf_ifs025",
-        "gfs_seamless",
-        "geosphere_arome_austria"
-      ]
-    },
-    {
-      "start": "2026-12-29T12:00:00+01:00",
-      "end": "2026-12-29T15:00:00+01:00",
-      "label": "12-15",
-      "icon": "cloud",
-      "t": 9,
-      "rh": 70,
-      "uv": 2,
-      "wind_kmh": 3,
-      "wind_dir": 221,
-      "precip_mm": 0.0,
-      "drops": 0,
-      "members_used": [
-        "italia_meteo_arpae_icon_2i",
-        "icon_d2",
-        "icon_eu",
-        "ecmwf_ifs025",
-        "gfs_seamless",
-        "geosphere_arome_austria"
-      ]
-    },
-    {
-      "start": "2026-12-29T15:00:00+01:00",
-      "end": "2026-12-29T18:00:00+01:00",
-      "label": "15-18",
-      "icon": "sun",
-      "t": 7,
-      "rh": 85,
-      "uv": 1,
-      "wind_kmh": 2,
-      "wind_dir": 229,
-      "precip_mm": 0.0,
-      "drops": 0,
-      "members_used": [
-        "italia_meteo_arpae_icon_2i",
-        "icon_d2",
-        "icon_eu",
-        "ecmwf_ifs025",
-        "gfs_seamless",
-        "geosphere_arome_austria"
-      ]
-    },
-    {
-      "start": "2026-12-29T18:00:00+01:00",
-      "end": "2026-12-29T21:00:00+01:00",
-      "label": "18-21",
-      "icon": "sun",
-      "t": 4,
       "rh": 90,
       "uv": 0,
-      "wind_kmh": 5,
-      "wind_dir": 54,
-      "precip_mm": 0.0,
-      "drops": 0,
+      "wind_kmh": 3,
+      "wind_dir": 80,
+      "precip_mm": 0.2,
+      "drops": 1,
       "members_used": [
         "italia_meteo_arpae_icon_2i",
         "icon_d2",
@@ -155,20 +92,21 @@
         "ecmwf_ifs025",
         "gfs_seamless",
         "geosphere_arome_austria"
-      ]
+      ],
+      "pop": 45
     },
     {
-      "start": "2026-12-29T21:00:00+01:00",
-      "end": "2026-12-30T00:00:00+01:00",
-      "label": "21-00",
-      "icon": "cloud",
-      "t": 5,
-      "rh": 86,
+      "start": "2026-12-30T12:00:00+01:00",
+      "end": "2026-12-30T15:00:00+01:00",
+      "label": "12-15",
+      "icon": "rain",
+      "t": 7,
+      "rh": 91,
       "uv": 0,
-      "wind_kmh": 5,
-      "wind_dir": 57,
-      "precip_mm": 0.0,
-      "drops": 0,
+      "wind_kmh": 4,
+      "wind_dir": 146,
+      "precip_mm": 0.4,
+      "drops": 1,
       "members_used": [
         "italia_meteo_arpae_icon_2i",
         "icon_d2",
@@ -176,193 +114,77 @@
         "ecmwf_ifs025",
         "gfs_seamless",
         "geosphere_arome_austria"
-      ]
+      ],
+      "pop": 50
+    },
+    {
+      "start": "2026-12-30T15:00:00+01:00",
+      "end": "2026-12-30T18:00:00+01:00",
+      "label": "15-18",
+      "icon": "rain",
+      "t": 7,
+      "rh": 97,
+      "uv": 0,
+      "wind_kmh": 3,
+      "wind_dir": 107,
+      "precip_mm": 0.5,
+      "drops": 1,
+      "members_used": [
+        "italia_meteo_arpae_icon_2i",
+        "icon_d2",
+        "icon_eu",
+        "ecmwf_ifs025",
+        "gfs_seamless",
+        "geosphere_arome_austria"
+      ],
+      "pop": 60
+    },
+    {
+      "start": "2026-12-30T18:00:00+01:00",
+      "end": "2026-12-30T21:00:00+01:00",
+      "label": "18-21",
+      "icon": "rain",
+      "t": 7,
+      "rh": 97,
+      "uv": 0,
+      "wind_kmh": 3,
+      "wind_dir": 45,
+      "precip_mm": 1.0,
+      "drops": 1,
+      "members_used": [
+        "italia_meteo_arpae_icon_2i",
+        "icon_d2",
+        "icon_eu",
+        "ecmwf_ifs025",
+        "gfs_seamless",
+        "geosphere_arome_austria"
+      ],
+      "pop": 95
+    },
+    {
+      "start": "2026-12-30T21:00:00+01:00",
+      "end": "2026-12-31T00:00:00+01:00",
+      "label": "21-00",
+      "icon": "rain",
+      "t": 7,
+      "rh": 97,
+      "uv": 0,
+      "wind_kmh": 3,
+      "wind_dir": 40,
+      "precip_mm": 0.8,
+      "drops": 1,
+      "members_used": [
+        "italia_meteo_arpae_icon_2i",
+        "icon_d2",
+        "icon_eu",
+        "ecmwf_ifs025",
+        "gfs_seamless",
+        "geosphere_arome_austria"
+      ],
+      "pop": 95
     }
   ],
   "days": [
-    {
-      "date": "2026-12-29",
-      "name": "TOR",
-      "icon": "cloud",
-      "t_am": 1,
-      "t_pm": 10,
-      "rh_pm": 78,
-      "uv_max": 2,
-      "wind_kmh": 8,
-      "wind_dir": 49,
-      "precip_mm": 0.0,
-      "drops": 0,
-      "blocks": [
-        {
-          "start": "2026-12-29T00:00:00+01:00",
-          "end": "2026-12-29T03:00:00+01:00",
-          "label": "00-03",
-          "icon": "sun",
-          "t": 2,
-          "rh": 91,
-          "uv": 0,
-          "wind_kmh": 6,
-          "wind_dir": 50,
-          "precip_mm": 0.0,
-          "drops": 0,
-          "members_used": [
-            "italia_meteo_arpae_icon_2i",
-            "icon_d2",
-            "icon_eu",
-            "ecmwf_ifs025",
-            "gfs_seamless",
-            "geosphere_arome_austria"
-          ]
-        },
-        {
-          "start": "2026-12-29T03:00:00+01:00",
-          "end": "2026-12-29T06:00:00+01:00",
-          "label": "03-06",
-          "icon": "cloud",
-          "t": 2,
-          "rh": 92,
-          "uv": 0,
-          "wind_kmh": 6,
-          "wind_dir": 48,
-          "precip_mm": 0.0,
-          "drops": 0,
-          "members_used": [
-            "italia_meteo_arpae_icon_2i",
-            "icon_d2",
-            "icon_eu",
-            "ecmwf_ifs025",
-            "gfs_seamless",
-            "geosphere_arome_austria"
-          ]
-        },
-        {
-          "start": "2026-12-29T06:00:00+01:00",
-          "end": "2026-12-29T09:00:00+01:00",
-          "label": "06-09",
-          "icon": "cloud",
-          "t": 2,
-          "rh": 88,
-          "uv": 0,
-          "wind_kmh": 7,
-          "wind_dir": 49,
-          "precip_mm": 0.0,
-          "drops": 0,
-          "members_used": [
-            "italia_meteo_arpae_icon_2i",
-            "icon_d2",
-            "icon_eu",
-            "ecmwf_ifs025",
-            "gfs_seamless",
-            "geosphere_arome_austria"
-          ]
-        },
-        {
-          "start": "2026-12-29T09:00:00+01:00",
-          "end": "2026-12-29T12:00:00+01:00",
-          "label": "09-12",
-          "icon": "cloud",
-          "t": 7,
-          "rh": 74,
-          "uv": 1,
-          "wind_kmh": 6,
-          "wind_dir": 51,
-          "precip_mm": 0.0,
-          "drops": 0,
-          "members_used": [
-            "italia_meteo_arpae_icon_2i",
-            "icon_d2",
-            "icon_eu",
-            "ecmwf_ifs025",
-            "gfs_seamless",
-            "geosphere_arome_austria"
-          ]
-        },
-        {
-          "start": "2026-12-29T12:00:00+01:00",
-          "end": "2026-12-29T15:00:00+01:00",
-          "label": "12-15",
-          "icon": "cloud",
-          "t": 9,
-          "rh": 70,
-          "uv": 2,
-          "wind_kmh": 3,
-          "wind_dir": 221,
-          "precip_mm": 0.0,
-          "drops": 0,
-          "members_used": [
-            "italia_meteo_arpae_icon_2i",
-            "icon_d2",
-            "icon_eu",
-            "ecmwf_ifs025",
-            "gfs_seamless",
-            "geosphere_arome_austria"
-          ]
-        },
-        {
-          "start": "2026-12-29T15:00:00+01:00",
-          "end": "2026-12-29T18:00:00+01:00",
-          "label": "15-18",
-          "icon": "sun",
-          "t": 7,
-          "rh": 85,
-          "uv": 1,
-          "wind_kmh": 2,
-          "wind_dir": 229,
-          "precip_mm": 0.0,
-          "drops": 0,
-          "members_used": [
-            "italia_meteo_arpae_icon_2i",
-            "icon_d2",
-            "icon_eu",
-            "ecmwf_ifs025",
-            "gfs_seamless",
-            "geosphere_arome_austria"
-          ]
-        },
-        {
-          "start": "2026-12-29T18:00:00+01:00",
-          "end": "2026-12-29T21:00:00+01:00",
-          "label": "18-21",
-          "icon": "sun",
-          "t": 4,
-          "rh": 90,
-          "uv": 0,
-          "wind_kmh": 5,
-          "wind_dir": 54,
-          "precip_mm": 0.0,
-          "drops": 0,
-          "members_used": [
-            "italia_meteo_arpae_icon_2i",
-            "icon_d2",
-            "icon_eu",
-            "ecmwf_ifs025",
-            "gfs_seamless",
-            "geosphere_arome_austria"
-          ]
-        },
-        {
-          "start": "2026-12-29T21:00:00+01:00",
-          "end": "2026-12-30T00:00:00+01:00",
-          "label": "21-00",
-          "icon": "cloud",
-          "t": 5,
-          "rh": 86,
-          "uv": 0,
-          "wind_kmh": 5,
-          "wind_dir": 57,
-          "precip_mm": 0.0,
-          "drops": 0,
-          "members_used": [
-            "italia_meteo_arpae_icon_2i",
-            "icon_d2",
-            "icon_eu",
-            "ecmwf_ifs025",
-            "gfs_seamless",
-            "geosphere_arome_austria"
-          ]
-        }
-      ]
-    },
     {
       "date": "2026-12-30",
       "name": "SRE",
@@ -372,8 +194,8 @@
       "rh_pm": 95,
       "uv_max": 0,
       "wind_kmh": 6,
-      "wind_dir": 63,
-      "precip_mm": 2.7,
+      "wind_dir": 53,
+      "precip_mm": 2.2,
       "drops": 1,
       "pop": 95,
       "blocks": [
@@ -383,11 +205,11 @@
           "label": "00-03",
           "icon": "cloud",
           "t": 7,
-          "rh": 90,
+          "rh": 89,
           "uv": 0,
           "wind_kmh": 4,
-          "wind_dir": 50,
-          "precip_mm": 0.1,
+          "wind_dir": 53,
+          "precip_mm": 0.0,
           "drops": 0,
           "members_used": [
             "italia_meteo_arpae_icon_2i",
@@ -396,8 +218,7 @@
             "ecmwf_ifs025",
             "gfs_seamless",
             "geosphere_arome_austria"
-          ],
-          "pop": 30
+          ]
         },
         {
           "start": "2026-12-30T03:00:00+01:00",
@@ -405,10 +226,10 @@
           "label": "03-06",
           "icon": "rain",
           "t": 6,
-          "rh": 94,
+          "rh": 92,
           "uv": 0,
-          "wind_kmh": 5,
-          "wind_dir": 63,
+          "wind_kmh": 4,
+          "wind_dir": 58,
           "precip_mm": 0.0,
           "drops": 0,
           "members_used": [
@@ -426,10 +247,10 @@
           "label": "06-09",
           "icon": "cloud",
           "t": 6,
-          "rh": 95,
+          "rh": 93,
           "uv": 0,
           "wind_kmh": 4,
-          "wind_dir": 68,
+          "wind_dir": 63,
           "precip_mm": 0.1,
           "drops": 0,
           "members_used": [
@@ -439,8 +260,7 @@
             "ecmwf_ifs025",
             "gfs_seamless",
             "geosphere_arome_austria"
-          ],
-          "pop": 35
+          ]
         },
         {
           "start": "2026-12-30T09:00:00+01:00",
@@ -451,7 +271,7 @@
           "rh": 90,
           "uv": 0,
           "wind_kmh": 3,
-          "wind_dir": 189,
+          "wind_dir": 80,
           "precip_mm": 0.2,
           "drops": 1,
           "members_used": [
@@ -462,19 +282,19 @@
             "gfs_seamless",
             "geosphere_arome_austria"
           ],
-          "pop": 35
+          "pop": 45
         },
         {
           "start": "2026-12-30T12:00:00+01:00",
           "end": "2026-12-30T15:00:00+01:00",
           "label": "12-15",
           "icon": "rain",
-          "t": 8,
+          "t": 7,
           "rh": 91,
           "uv": 0,
           "wind_kmh": 4,
-          "wind_dir": 216,
-          "precip_mm": 0.3,
+          "wind_dir": 146,
+          "precip_mm": 0.4,
           "drops": 1,
           "members_used": [
             "italia_meteo_arpae_icon_2i",
@@ -484,7 +304,7 @@
             "gfs_seamless",
             "geosphere_arome_austria"
           ],
-          "pop": 65
+          "pop": 50
         },
         {
           "start": "2026-12-30T15:00:00+01:00",
@@ -492,11 +312,11 @@
           "label": "15-18",
           "icon": "rain",
           "t": 7,
-          "rh": 96,
+          "rh": 97,
           "uv": 0,
           "wind_kmh": 3,
-          "wind_dir": 146,
-          "precip_mm": 0.7,
+          "wind_dir": 107,
+          "precip_mm": 0.5,
           "drops": 1,
           "members_used": [
             "italia_meteo_arpae_icon_2i",
@@ -506,7 +326,7 @@
             "gfs_seamless",
             "geosphere_arome_austria"
           ],
-          "pop": 55
+          "pop": 60
         },
         {
           "start": "2026-12-30T18:00:00+01:00",
@@ -516,9 +336,9 @@
           "t": 7,
           "rh": 97,
           "uv": 0,
-          "wind_kmh": 2,
-          "wind_dir": 38,
-          "precip_mm": 1.4,
+          "wind_kmh": 3,
+          "wind_dir": 45,
+          "precip_mm": 1.0,
           "drops": 1,
           "members_used": [
             "italia_meteo_arpae_icon_2i",
@@ -538,9 +358,9 @@
           "t": 7,
           "rh": 97,
           "uv": 0,
-          "wind_kmh": 2,
-          "wind_dir": 39,
-          "precip_mm": 1.0,
+          "wind_kmh": 3,
+          "wind_dir": 40,
+          "precip_mm": 0.8,
           "drops": 1,
           "members_used": [
             "italia_meteo_arpae_icon_2i",
@@ -563,7 +383,7 @@
       "rh_pm": 95,
       "uv_max": 0,
       "wind_kmh": 22,
-      "wind_dir": 184,
+      "wind_dir": 190,
       "precip_mm": 24.1,
       "drops": 3,
       "pop": 95,
@@ -574,11 +394,11 @@
           "label": "00-03",
           "icon": "rain",
           "t": 7,
-          "rh": 97,
+          "rh": 98,
           "uv": 0,
           "wind_kmh": 3,
-          "wind_dir": 51,
-          "precip_mm": 1.1,
+          "wind_dir": 54,
+          "precip_mm": 1.0,
           "drops": 1,
           "members_used": [
             "italia_meteo_arpae_icon_2i",
@@ -588,19 +408,19 @@
             "gfs_seamless",
             "geosphere_arome_austria"
           ],
-          "pop": 85
+          "pop": 75
         },
         {
           "start": "2026-12-31T03:00:00+01:00",
           "end": "2026-12-31T06:00:00+01:00",
           "label": "03-06",
           "icon": "rain",
-          "t": 8,
-          "rh": 96,
+          "t": 7,
+          "rh": 98,
           "uv": 0,
-          "wind_kmh": 4,
-          "wind_dir": 59,
-          "precip_mm": 2.9,
+          "wind_kmh": 3,
+          "wind_dir": 81,
+          "precip_mm": 2.5,
           "drops": 2,
           "members_used": [
             "italia_meteo_arpae_icon_2i",
@@ -620,10 +440,10 @@
           "t": 8,
           "rh": 97,
           "uv": 0,
-          "wind_kmh": 5,
-          "wind_dir": 147,
-          "precip_mm": 6.5,
-          "drops": 3,
+          "wind_kmh": 7,
+          "wind_dir": 158,
+          "precip_mm": 5.9,
+          "drops": 2,
           "members_used": [
             "italia_meteo_arpae_icon_2i",
             "icon_d2",
@@ -642,9 +462,9 @@
           "t": 10,
           "rh": 97,
           "uv": 0,
-          "wind_kmh": 14,
-          "wind_dir": 181,
-          "precip_mm": 7.5,
+          "wind_kmh": 16,
+          "wind_dir": 182,
+          "precip_mm": 7.6,
           "drops": 3,
           "members_used": [
             "italia_meteo_arpae_icon_2i",
@@ -662,11 +482,11 @@
           "label": "12-15",
           "icon": "rain",
           "t": 11,
-          "rh": 94,
+          "rh": 95,
           "uv": 0,
-          "wind_kmh": 20,
-          "wind_dir": 184,
-          "precip_mm": 5.6,
+          "wind_kmh": 19,
+          "wind_dir": 190,
+          "precip_mm": 5.8,
           "drops": 2,
           "members_used": [
             "italia_meteo_arpae_icon_2i",
@@ -684,7 +504,7 @@
           "label": "15-18",
           "icon": "rain",
           "t": 10,
-          "rh": 96,
+          "rh": 95,
           "uv": 0,
           "wind_kmh": 17,
           "wind_dir": 198,
@@ -698,7 +518,7 @@
             "gfs_seamless",
             "geosphere_arome_austria"
           ],
-          "pop": 90
+          "pop": 95
         },
         {
           "start": "2026-12-31T18:00:00+01:00",
@@ -706,11 +526,11 @@
           "label": "18-21",
           "icon": "rain",
           "t": 8,
-          "rh": 97,
+          "rh": 96,
           "uv": 0,
           "wind_kmh": 8,
-          "wind_dir": 177,
-          "precip_mm": 1.1,
+          "wind_dir": 200,
+          "precip_mm": 1.4,
           "drops": 1,
           "members_used": [
             "italia_meteo_arpae_icon_2i",
@@ -720,19 +540,19 @@
             "gfs_seamless",
             "geosphere_arome_austria"
           ],
-          "pop": 75
+          "pop": 80
         },
         {
           "start": "2026-12-31T21:00:00+01:00",
           "end": "2027-01-01T00:00:00+01:00",
           "label": "21-00",
           "icon": "rain",
-          "t": 7,
-          "rh": 98,
+          "t": 8,
+          "rh": 97,
           "uv": 0,
-          "wind_kmh": 5,
-          "wind_dir": 146,
-          "precip_mm": 0.6,
+          "wind_kmh": 6,
+          "wind_dir": 172,
+          "precip_mm": 1.0,
           "drops": 1,
           "members_used": [
             "italia_meteo_arpae_icon_2i",
@@ -742,23 +562,23 @@
             "gfs_seamless",
             "geosphere_arome_austria"
           ],
-          "pop": 60
+          "pop": 65
         }
       ]
     },
     {
       "date": "2027-01-01",
       "name": "PET",
-      "icon": "storm",
+      "icon": "rain",
       "t_am": 5,
       "t_pm": 9,
       "rh_pm": 72,
       "uv_max": 2,
-      "wind_kmh": 13,
-      "wind_dir": 208,
-      "precip_mm": 1.5,
+      "wind_kmh": 11,
+      "wind_dir": 179,
+      "precip_mm": 1.3,
       "drops": 1,
-      "pop": 50,
+      "pop": 65,
       "blocks": [
         {
           "start": "2027-01-01T00:00:00+01:00",
@@ -768,9 +588,9 @@
           "t": 6,
           "rh": 98,
           "uv": 0,
-          "wind_kmh": 7,
-          "wind_dir": 126,
-          "precip_mm": 0.6,
+          "wind_kmh": 6,
+          "wind_dir": 162,
+          "precip_mm": 0.5,
           "drops": 1,
           "members_used": [
             "italia_meteo_arpae_icon_2i",
@@ -791,8 +611,8 @@
           "rh": 97,
           "uv": 0,
           "wind_kmh": 5,
-          "wind_dir": 134,
-          "precip_mm": 0.5,
+          "wind_dir": 55,
+          "precip_mm": 0.4,
           "drops": 1,
           "members_used": [
             "italia_meteo_arpae_icon_2i",
@@ -802,19 +622,19 @@
             "gfs_seamless",
             "geosphere_arome_austria"
           ],
-          "pop": 45
+          "pop": 60
         },
         {
           "start": "2027-01-01T06:00:00+01:00",
           "end": "2027-01-01T09:00:00+01:00",
           "label": "06-09",
-          "icon": "storm",
+          "icon": "rain",
           "t": 6,
-          "rh": 95,
+          "rh": 96,
           "uv": 0,
-          "wind_kmh": 8,
-          "wind_dir": 85,
-          "precip_mm": 1.0,
+          "wind_kmh": 6,
+          "wind_dir": 73,
+          "precip_mm": 0.9,
           "drops": 1,
           "members_used": [
             "italia_meteo_arpae_icon_2i",
@@ -824,7 +644,7 @@
             "gfs_seamless",
             "geosphere_arome_austria"
           ],
-          "pop": 50
+          "pop": 65
         },
         {
           "start": "2027-01-01T09:00:00+01:00",
@@ -832,11 +652,11 @@
           "label": "09-12",
           "icon": "partly",
           "t": 7,
-          "rh": 83,
+          "rh": 89,
           "uv": 1,
           "wind_kmh": 7,
-          "wind_dir": 196,
-          "precip_mm": 0.0,
+          "wind_dir": 65,
+          "precip_mm": 0.1,
           "drops": 0,
           "members_used": [
             "italia_meteo_arpae_icon_2i",
@@ -845,18 +665,19 @@
             "ecmwf_ifs025",
             "gfs_seamless",
             "geosphere_arome_austria"
-          ]
+          ],
+          "pop": 30
         },
         {
           "start": "2027-01-01T12:00:00+01:00",
           "end": "2027-01-01T15:00:00+01:00",
           "label": "12-15",
-          "icon": "cloud",
+          "icon": "rain",
           "t": 9,
-          "rh": 67,
+          "rh": 70,
           "uv": 2,
-          "wind_kmh": 10,
-          "wind_dir": 208,
+          "wind_kmh": 9,
+          "wind_dir": 178,
           "precip_mm": 0.0,
           "drops": 0,
           "members_used": [
@@ -872,13 +693,13 @@
           "start": "2027-01-01T15:00:00+01:00",
           "end": "2027-01-01T18:00:00+01:00",
           "label": "15-18",
-          "icon": "cloud",
+          "icon": "rain",
           "t": 7,
           "rh": 78,
           "uv": 1,
-          "wind_kmh": 11,
-          "wind_dir": 208,
-          "precip_mm": 0.0,
+          "wind_kmh": 10,
+          "wind_dir": 179,
+          "precip_mm": 0.1,
           "drops": 0,
           "members_used": [
             "italia_meteo_arpae_icon_2i",
@@ -895,11 +716,11 @@
           "label": "18-21",
           "icon": "cloud",
           "t": 6,
-          "rh": 86,
+          "rh": 88,
           "uv": 0,
-          "wind_kmh": 9,
-          "wind_dir": 108,
-          "precip_mm": 0.5,
+          "wind_kmh": 8,
+          "wind_dir": 134,
+          "precip_mm": 0.2,
           "drops": 1,
           "members_used": [
             "italia_meteo_arpae_icon_2i",
@@ -908,8 +729,7 @@
             "ecmwf_ifs025",
             "gfs_seamless",
             "geosphere_arome_austria"
-          ],
-          "pop": 50
+          ]
         },
         {
           "start": "2027-01-01T21:00:00+01:00",
@@ -917,11 +737,11 @@
           "label": "21-00",
           "icon": "rain",
           "t": 5,
-          "rh": 89,
+          "rh": 85,
           "uv": 0,
-          "wind_kmh": 9,
-          "wind_dir": 78,
-          "precip_mm": 3.2,
+          "wind_kmh": 7,
+          "wind_dir": 83,
+          "precip_mm": 2.6,
           "drops": 2,
           "members_used": [
             "italia_meteo_arpae_icon_2i",
@@ -931,7 +751,7 @@
             "gfs_seamless",
             "geosphere_arome_austria"
           ],
-          "pop": 60
+          "pop": 80
         }
       ]
     },
@@ -939,15 +759,15 @@
       "date": "2027-01-02",
       "name": "SOB",
       "icon": "rain",
-      "t_am": 5,
-      "t_pm": 10,
-      "rh_pm": 68,
+      "t_am": 7,
+      "t_pm": 9,
+      "rh_pm": 94,
       "uv_max": 0,
-      "wind_kmh": 20,
-      "wind_dir": 45,
-      "precip_mm": 2.9,
-      "drops": 1,
-      "pop": 50,
+      "wind_kmh": 19,
+      "wind_dir": 162,
+      "precip_mm": 13.4,
+      "drops": 2,
+      "pop": 70,
       "blocks": [
         {
           "start": "2027-01-02T00:00:00+01:00",
@@ -957,8 +777,96 @@
           "t": 7,
           "rh": 94,
           "uv": 0,
-          "wind_kmh": 18,
-          "wind_dir": 108,
+          "wind_kmh": 19,
+          "wind_dir": 162,
+          "precip_mm": 4.1,
+          "drops": 2,
+          "members_used": [
+            "italia_meteo_arpae_icon_2i",
+            "icon_d2",
+            "icon_eu",
+            "ecmwf_ifs025",
+            "gfs_seamless",
+            "geosphere_arome_austria"
+          ],
+          "pop": 90
+        },
+        {
+          "start": "2027-01-02T03:00:00+01:00",
+          "end": "2027-01-02T06:00:00+01:00",
+          "label": "03-06",
+          "icon": "rain",
+          "t": 7,
+          "rh": 95,
+          "uv": 0,
+          "wind_kmh": 16,
+          "wind_dir": 164,
+          "precip_mm": 2.6,
+          "drops": 2,
+          "members_used": [
+            "italia_meteo_arpae_icon_2i",
+            "icon_d2",
+            "icon_eu",
+            "ecmwf_ifs025",
+            "gfs_seamless",
+            "geosphere_arome_austria"
+          ],
+          "pop": 90
+        },
+        {
+          "start": "2027-01-02T06:00:00+01:00",
+          "end": "2027-01-02T09:00:00+01:00",
+          "label": "06-09",
+          "icon": "rain",
+          "t": 8,
+          "rh": 96,
+          "uv": 0,
+          "wind_kmh": 10,
+          "wind_dir": 104,
+          "precip_mm": 0.7,
+          "drops": 1,
+          "members_used": [
+            "italia_meteo_arpae_icon_2i",
+            "icon_d2",
+            "icon_eu",
+            "ecmwf_ifs025",
+            "gfs_seamless",
+            "geosphere_arome_austria"
+          ],
+          "pop": 70
+        },
+        {
+          "start": "2027-01-02T09:00:00+01:00",
+          "end": "2027-01-02T12:00:00+01:00",
+          "label": "09-12",
+          "icon": "rain",
+          "t": 8,
+          "rh": 96,
+          "uv": 0,
+          "wind_kmh": 7,
+          "wind_dir": 137,
+          "precip_mm": 1.6,
+          "drops": 1,
+          "members_used": [
+            "italia_meteo_arpae_icon_2i",
+            "icon_d2",
+            "icon_eu",
+            "ecmwf_ifs025",
+            "gfs_seamless",
+            "geosphere_arome_austria"
+          ],
+          "pop": 60
+        },
+        {
+          "start": "2027-01-02T12:00:00+01:00",
+          "end": "2027-01-02T15:00:00+01:00",
+          "label": "12-15",
+          "icon": "rain",
+          "t": 9,
+          "rh": 94,
+          "uv": 0,
+          "wind_kmh": 3,
+          "wind_dir": 162,
           "precip_mm": 3.4,
           "drops": 2,
           "members_used": [
@@ -969,300 +877,20 @@
             "gfs_seamless",
             "geosphere_arome_austria"
           ],
-          "pop": 80
-        },
-        {
-          "start": "2027-01-02T03:00:00+01:00",
-          "end": "2027-01-02T06:00:00+01:00",
-          "label": "03-06",
-          "icon": "rain",
-          "t": 7,
-          "rh": 96,
-          "uv": 0,
-          "wind_kmh": 15,
-          "wind_dir": 142,
-          "precip_mm": 1.3,
-          "drops": 1,
-          "members_used": [
-            "italia_meteo_arpae_icon_2i",
-            "icon_d2",
-            "icon_eu",
-            "ecmwf_ifs025",
-            "gfs_seamless",
-            "geosphere_arome_austria"
-          ],
-          "pop": 80
-        },
-        {
-          "start": "2027-01-02T06:00:00+01:00",
-          "end": "2027-01-02T09:00:00+01:00",
-          "label": "06-09",
-          "icon": "rain",
-          "t": 6,
-          "rh": 97,
-          "uv": 0,
-          "wind_kmh": 4,
-          "wind_dir": 87,
-          "precip_mm": 0.1,
-          "drops": 0,
-          "members_used": [
-            "italia_meteo_arpae_icon_2i",
-            "icon_d2",
-            "icon_eu",
-            "ecmwf_ifs025",
-            "gfs_seamless",
-            "geosphere_arome_austria"
-          ],
-          "pop": 50
-        },
-        {
-          "start": "2027-01-02T09:00:00+01:00",
-          "end": "2027-01-02T12:00:00+01:00",
-          "label": "09-12",
-          "icon": "rain",
-          "t": 7,
-          "rh": 89,
-          "uv": 0,
-          "wind_kmh": 8,
-          "wind_dir": 165,
-          "precip_mm": 0.1,
-          "drops": 0,
-          "members_used": [
-            "italia_meteo_arpae_icon_2i",
-            "icon_d2",
-            "icon_eu",
-            "ecmwf_ifs025",
-            "gfs_seamless",
-            "geosphere_arome_austria"
-          ],
-          "pop": 40
-        },
-        {
-          "start": "2027-01-02T12:00:00+01:00",
-          "end": "2027-01-02T15:00:00+01:00",
-          "label": "12-15",
-          "icon": "rain",
-          "t": 10,
-          "rh": 65,
-          "uv": 0,
-          "wind_kmh": 9,
-          "wind_dir": 176,
-          "precip_mm": 0.1,
-          "drops": 0,
-          "members_used": [
-            "italia_meteo_arpae_icon_2i",
-            "icon_d2",
-            "icon_eu",
-            "ecmwf_ifs025",
-            "gfs_seamless",
-            "geosphere_arome_austria"
-          ],
-          "pop": 40
+          "pop": 60
         },
         {
           "start": "2027-01-02T15:00:00+01:00",
           "end": "2027-01-02T18:00:00+01:00",
           "label": "15-18",
-          "icon": "cloud",
-          "t": 8,
-          "rh": 74,
-          "uv": 0,
-          "wind_kmh": 4,
-          "wind_dir": 27,
-          "precip_mm": 0.1,
-          "drops": 0,
-          "members_used": [
-            "italia_meteo_arpae_icon_2i",
-            "icon_d2",
-            "icon_eu",
-            "ecmwf_ifs025",
-            "gfs_seamless",
-            "geosphere_arome_austria"
-          ],
-          "pop": 40
-        },
-        {
-          "start": "2027-01-02T18:00:00+01:00",
-          "end": "2027-01-02T21:00:00+01:00",
-          "label": "18-21",
-          "icon": "cloud",
-          "t": 7,
-          "rh": 85,
-          "uv": 0,
-          "wind_kmh": 12,
-          "wind_dir": 59,
-          "precip_mm": 2.5,
-          "drops": 2,
-          "members_used": [
-            "italia_meteo_arpae_icon_2i",
-            "icon_d2",
-            "icon_eu",
-            "ecmwf_ifs025",
-            "gfs_seamless",
-            "geosphere_arome_austria"
-          ],
-          "pop": 45
-        },
-        {
-          "start": "2027-01-02T21:00:00+01:00",
-          "end": "2027-01-03T00:00:00+01:00",
-          "label": "21-00",
-          "icon": "cloud",
-          "t": 6,
-          "rh": 90,
-          "uv": 0,
-          "wind_kmh": 20,
-          "wind_dir": 45,
-          "precip_mm": 5.8,
-          "drops": 2,
-          "members_used": [
-            "italia_meteo_arpae_icon_2i",
-            "icon_d2",
-            "icon_eu",
-            "ecmwf_ifs025",
-            "gfs_seamless",
-            "geosphere_arome_austria"
-          ],
-          "pop": 45
-        }
-      ]
-    },
-    {
-      "date": "2027-01-03",
-      "name": "NED",
-      "icon": "snow",
-      "t_am": 3,
-      "t_pm": 6,
-      "rh_pm": 64,
-      "uv_max": 0,
-      "wind_kmh": 26,
-      "wind_dir": 8,
-      "precip_mm": 6.0,
-      "drops": 2,
-      "pop": 85,
-      "blocks": [
-        {
-          "start": "2027-01-03T00:00:00+01:00",
-          "end": "2027-01-03T03:00:00+01:00",
-          "label": "00-03",
-          "icon": "snow",
-          "t": 4,
-          "rh": 86,
-          "uv": 0,
-          "wind_kmh": 26,
-          "wind_dir": 8,
-          "precip_mm": 8.0,
-          "drops": 3,
-          "members_used": [
-            "italia_meteo_arpae_icon_2i",
-            "icon_d2",
-            "icon_eu",
-            "ecmwf_ifs025",
-            "gfs_seamless",
-            "geosphere_arome_austria"
-          ],
-          "pop": 65
-        },
-        {
-          "start": "2027-01-03T03:00:00+01:00",
-          "end": "2027-01-03T06:00:00+01:00",
-          "label": "03-06",
-          "icon": "snow",
-          "t": 4,
-          "rh": 87,
-          "uv": 0,
-          "wind_kmh": 22,
-          "wind_dir": 31,
-          "precip_mm": 6.9,
-          "drops": 3,
-          "members_used": [
-            "italia_meteo_arpae_icon_2i",
-            "icon_d2",
-            "icon_eu",
-            "ecmwf_ifs025",
-            "gfs_seamless",
-            "geosphere_arome_austria"
-          ],
-          "pop": 85
-        },
-        {
-          "start": "2027-01-03T06:00:00+01:00",
-          "end": "2027-01-03T09:00:00+01:00",
-          "label": "06-09",
-          "icon": "snow",
-          "t": 3,
-          "rh": 86,
-          "uv": 0,
-          "wind_kmh": 16,
-          "wind_dir": 19,
-          "precip_mm": 3.7,
-          "drops": 2,
-          "members_used": [
-            "italia_meteo_arpae_icon_2i",
-            "icon_d2",
-            "icon_eu",
-            "ecmwf_ifs025",
-            "gfs_seamless",
-            "geosphere_arome_austria"
-          ],
-          "pop": 85
-        },
-        {
-          "start": "2027-01-03T09:00:00+01:00",
-          "end": "2027-01-03T12:00:00+01:00",
-          "label": "09-12",
-          "icon": "snow",
-          "t": 4,
-          "rh": 76,
-          "uv": 0,
-          "wind_kmh": 14,
-          "wind_dir": 40,
-          "precip_mm": 1.1,
-          "drops": 1,
-          "members_used": [
-            "italia_meteo_arpae_icon_2i",
-            "icon_d2",
-            "icon_eu",
-            "ecmwf_ifs025",
-            "gfs_seamless",
-            "geosphere_arome_austria"
-          ],
-          "pop": 80
-        },
-        {
-          "start": "2027-01-03T12:00:00+01:00",
-          "end": "2027-01-03T15:00:00+01:00",
-          "label": "12-15",
-          "icon": "snow",
-          "t": 5,
-          "rh": 61,
-          "uv": 0,
-          "wind_kmh": 12,
-          "wind_dir": 52,
-          "precip_mm": 0.6,
-          "drops": 1,
-          "members_used": [
-            "italia_meteo_arpae_icon_2i",
-            "icon_d2",
-            "icon_eu",
-            "ecmwf_ifs025",
-            "gfs_seamless",
-            "geosphere_arome_austria"
-          ],
-          "pop": 65
-        },
-        {
-          "start": "2027-01-03T15:00:00+01:00",
-          "end": "2027-01-03T18:00:00+01:00",
-          "label": "15-18",
-          "icon": "snow",
-          "t": 4,
-          "rh": 66,
+          "icon": "rain",
+          "t": 9,
+          "rh": 94,
           "uv": 0,
           "wind_kmh": 13,
-          "wind_dir": 61,
-          "precip_mm": 0.4,
-          "drops": 1,
+          "wind_dir": 187,
+          "precip_mm": 3.3,
+          "drops": 2,
           "members_used": [
             "italia_meteo_arpae_icon_2i",
             "icon_d2",
@@ -1274,16 +902,186 @@
           "pop": 60
         },
         {
-          "start": "2027-01-03T18:00:00+01:00",
-          "end": "2027-01-03T21:00:00+01:00",
+          "start": "2027-01-02T18:00:00+01:00",
+          "end": "2027-01-02T21:00:00+01:00",
           "label": "18-21",
-          "icon": "snow",
-          "t": 4,
-          "rh": 66,
+          "icon": "rain",
+          "t": 9,
+          "rh": 94,
+          "uv": 0,
+          "wind_kmh": 16,
+          "wind_dir": 309,
+          "precip_mm": 4.3,
+          "drops": 2,
+          "members_used": [
+            "italia_meteo_arpae_icon_2i",
+            "icon_d2",
+            "icon_eu",
+            "ecmwf_ifs025",
+            "gfs_seamless",
+            "geosphere_arome_austria"
+          ],
+          "pop": 60
+        },
+        {
+          "start": "2027-01-02T21:00:00+01:00",
+          "end": "2027-01-03T00:00:00+01:00",
+          "label": "21-00",
+          "icon": "rain",
+          "t": 9,
+          "rh": 95,
           "uv": 0,
           "wind_kmh": 12,
-          "wind_dir": 33,
-          "precip_mm": 0.2,
+          "wind_dir": 189,
+          "precip_mm": 5.6,
+          "drops": 2,
+          "members_used": [
+            "italia_meteo_arpae_icon_2i",
+            "icon_d2",
+            "icon_eu",
+            "ecmwf_ifs025",
+            "gfs_seamless",
+            "geosphere_arome_austria"
+          ],
+          "pop": 60
+        }
+      ]
+    },
+    {
+      "date": "2027-01-03",
+      "name": "NED",
+      "icon": "snow",
+      "t_am": 3,
+      "t_pm": 10,
+      "rh_pm": 48,
+      "uv_max": 0,
+      "wind_kmh": 25,
+      "wind_dir": 52,
+      "precip_mm": 6.1,
+      "drops": 2,
+      "pop": 85,
+      "blocks": [
+        {
+          "start": "2027-01-03T00:00:00+01:00",
+          "end": "2027-01-03T03:00:00+01:00",
+          "label": "00-03",
+          "icon": "rain",
+          "t": 9,
+          "rh": 92,
+          "uv": 0,
+          "wind_kmh": 16,
+          "wind_dir": 75,
+          "precip_mm": 8.4,
+          "drops": 3,
+          "members_used": [
+            "italia_meteo_arpae_icon_2i",
+            "icon_d2",
+            "icon_eu",
+            "ecmwf_ifs025",
+            "gfs_seamless",
+            "geosphere_arome_austria"
+          ],
+          "pop": 80
+        },
+        {
+          "start": "2027-01-03T03:00:00+01:00",
+          "end": "2027-01-03T06:00:00+01:00",
+          "label": "03-06",
+          "icon": "snow",
+          "t": 4,
+          "rh": 89,
+          "uv": 0,
+          "wind_kmh": 21,
+          "wind_dir": 52,
+          "precip_mm": 5.2,
+          "drops": 2,
+          "members_used": [
+            "italia_meteo_arpae_icon_2i",
+            "icon_d2",
+            "icon_eu",
+            "ecmwf_ifs025",
+            "gfs_seamless",
+            "geosphere_arome_austria"
+          ],
+          "pop": 65
+        },
+        {
+          "start": "2027-01-03T06:00:00+01:00",
+          "end": "2027-01-03T09:00:00+01:00",
+          "label": "06-09",
+          "icon": "snow",
+          "t": 5,
+          "rh": 66,
+          "uv": 0,
+          "wind_kmh": 25,
+          "wind_dir": 52,
+          "precip_mm": 1.5,
+          "drops": 1,
+          "members_used": [
+            "italia_meteo_arpae_icon_2i",
+            "icon_d2",
+            "icon_eu",
+            "ecmwf_ifs025",
+            "gfs_seamless",
+            "geosphere_arome_austria"
+          ],
+          "pop": 65
+        },
+        {
+          "start": "2027-01-03T09:00:00+01:00",
+          "end": "2027-01-03T12:00:00+01:00",
+          "label": "09-12",
+          "icon": "rain",
+          "t": 6,
+          "rh": 59,
+          "uv": 0,
+          "wind_kmh": 21,
+          "wind_dir": 57,
+          "precip_mm": 0.4,
+          "drops": 1,
+          "members_used": [
+            "italia_meteo_arpae_icon_2i",
+            "icon_d2",
+            "icon_eu",
+            "ecmwf_ifs025",
+            "gfs_seamless",
+            "geosphere_arome_austria"
+          ],
+          "pop": 85
+        },
+        {
+          "start": "2027-01-03T12:00:00+01:00",
+          "end": "2027-01-03T15:00:00+01:00",
+          "label": "12-15",
+          "icon": "rain",
+          "t": 7,
+          "rh": 51,
+          "uv": 0,
+          "wind_kmh": 19,
+          "wind_dir": 51,
+          "precip_mm": 1.0,
+          "drops": 1,
+          "members_used": [
+            "italia_meteo_arpae_icon_2i",
+            "icon_d2",
+            "icon_eu",
+            "ecmwf_ifs025",
+            "gfs_seamless",
+            "geosphere_arome_austria"
+          ],
+          "pop": 50
+        },
+        {
+          "start": "2027-01-03T15:00:00+01:00",
+          "end": "2027-01-03T18:00:00+01:00",
+          "label": "15-18",
+          "icon": "cloud",
+          "t": 6,
+          "rh": 48,
+          "uv": 0,
+          "wind_kmh": 20,
+          "wind_dir": 50,
+          "precip_mm": 1.7,
           "drops": 1,
           "members_used": [
             "italia_meteo_arpae_icon_2i",
@@ -1296,15 +1094,96 @@
           "pop": 40
         },
         {
+          "start": "2027-01-03T18:00:00+01:00",
+          "end": "2027-01-03T21:00:00+01:00",
+          "label": "18-21",
+          "icon": "snow",
+          "t": 5,
+          "rh": 50,
+          "uv": 0,
+          "wind_kmh": 15,
+          "wind_dir": 53,
+          "precip_mm": 1.5,
+          "drops": 1,
+          "members_used": [
+            "italia_meteo_arpae_icon_2i",
+            "icon_d2",
+            "icon_eu",
+            "ecmwf_ifs025",
+            "gfs_seamless",
+            "geosphere_arome_austria"
+          ],
+          "pop": 50
+        },
+        {
           "start": "2027-01-03T21:00:00+01:00",
           "end": "2027-01-04T00:00:00+01:00",
           "label": "21-00",
           "icon": "snow",
+          "t": 4,
+          "rh": 54,
+          "uv": 0,
+          "wind_kmh": 13,
+          "wind_dir": 22,
+          "precip_mm": 0.8,
+          "drops": 1,
+          "members_used": [
+            "italia_meteo_arpae_icon_2i",
+            "icon_d2",
+            "icon_eu",
+            "ecmwf_ifs025",
+            "gfs_seamless",
+            "geosphere_arome_austria"
+          ],
+          "pop": 45
+        }
+      ]
+    },
+    {
+      "date": "2027-01-04",
+      "name": "PON",
+      "icon": "snow",
+      "t_am": -2,
+      "t_pm": 8,
+      "rh_pm": 48,
+      "uv_max": 1,
+      "wind_kmh": 11,
+      "wind_dir": 46,
+      "precip_mm": 0.0,
+      "drops": 0,
+      "blocks": [
+        {
+          "start": "2027-01-04T00:00:00+01:00",
+          "end": "2027-01-04T03:00:00+01:00",
+          "label": "00-03",
+          "icon": "snow",
           "t": 3,
-          "rh": 71,
+          "rh": 59,
           "uv": 0,
           "wind_kmh": 9,
-          "wind_dir": 8,
+          "wind_dir": 36,
+          "precip_mm": 0.2,
+          "drops": 1,
+          "members_used": [
+            "italia_meteo_arpae_icon_2i",
+            "icon_d2",
+            "icon_eu",
+            "ecmwf_ifs025",
+            "gfs_seamless",
+            "geosphere_arome_austria"
+          ],
+          "pop": 35
+        },
+        {
+          "start": "2027-01-04T03:00:00+01:00",
+          "end": "2027-01-04T06:00:00+01:00",
+          "label": "03-06",
+          "icon": "snow",
+          "t": 3,
+          "rh": 67,
+          "uv": 0,
+          "wind_kmh": 9,
+          "wind_dir": 18,
           "precip_mm": 0.1,
           "drops": 0,
           "members_used": [
@@ -1314,75 +1193,19 @@
             "ecmwf_ifs025",
             "gfs_seamless",
             "geosphere_arome_austria"
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2027-01-04",
-      "name": "PON",
-      "icon": "cloud",
-      "t_am": -2,
-      "t_pm": 6,
-      "rh_pm": 54,
-      "uv_max": 1,
-      "wind_kmh": 11,
-      "wind_dir": 47,
-      "precip_mm": 0.0,
-      "drops": 0,
-      "blocks": [
-        {
-          "start": "2027-01-04T00:00:00+01:00",
-          "end": "2027-01-04T03:00:00+01:00",
-          "label": "00-03",
-          "icon": "cloud",
-          "t": 3,
-          "rh": 67,
-          "uv": 0,
-          "wind_kmh": 9,
-          "wind_dir": 10,
-          "precip_mm": 0.0,
-          "drops": 0,
-          "members_used": [
-            "italia_meteo_arpae_icon_2i",
-            "icon_d2",
-            "icon_eu",
-            "ecmwf_ifs025",
-            "gfs_seamless",
-            "geosphere_arome_austria"
-          ]
-        },
-        {
-          "start": "2027-01-04T03:00:00+01:00",
-          "end": "2027-01-04T06:00:00+01:00",
-          "label": "03-06",
-          "icon": "cloud",
-          "t": 2,
-          "rh": 69,
-          "uv": 0,
-          "wind_kmh": 7,
-          "wind_dir": 24,
-          "precip_mm": 0.0,
-          "drops": 0,
-          "members_used": [
-            "italia_meteo_arpae_icon_2i",
-            "icon_d2",
-            "icon_eu",
-            "ecmwf_ifs025",
-            "gfs_seamless",
-            "geosphere_arome_austria"
-          ]
+          ],
+          "pop": 35
         },
         {
           "start": "2027-01-04T06:00:00+01:00",
           "end": "2027-01-04T09:00:00+01:00",
           "label": "06-09",
-          "icon": "cloud",
+          "icon": "snow",
           "t": 2,
-          "rh": 70,
+          "rh": 68,
           "uv": 0,
           "wind_kmh": 6,
-          "wind_dir": 40,
+          "wind_dir": 21,
           "precip_mm": 0.0,
           "drops": 0,
           "members_used": [
@@ -1400,10 +1223,10 @@
           "label": "09-12",
           "icon": "cloud",
           "t": 4,
-          "rh": 61,
+          "rh": 58,
           "uv": 1,
-          "wind_kmh": 6,
-          "wind_dir": 53,
+          "wind_kmh": 5,
+          "wind_dir": 15,
           "precip_mm": 0.0,
           "drops": 0,
           "members_used": [
@@ -1420,11 +1243,11 @@
           "end": "2027-01-04T15:00:00+01:00",
           "label": "12-15",
           "icon": "cloud",
-          "t": 6,
-          "rh": 48,
+          "t": 7,
+          "rh": 43,
           "uv": 1,
-          "wind_kmh": 4,
-          "wind_dir": 15,
+          "wind_kmh": 5,
+          "wind_dir": 354,
           "precip_mm": 0.0,
           "drops": 0,
           "members_used": [
@@ -1441,11 +1264,11 @@
           "end": "2027-01-04T18:00:00+01:00",
           "label": "15-18",
           "icon": "cloud",
-          "t": 3,
-          "rh": 60,
+          "t": 6,
+          "rh": 53,
           "uv": 1,
-          "wind_kmh": 7,
-          "wind_dir": 33,
+          "wind_kmh": 6,
+          "wind_dir": 46,
           "precip_mm": 0.0,
           "drops": 0,
           "members_used": [
@@ -1461,12 +1284,12 @@
           "start": "2027-01-04T18:00:00+01:00",
           "end": "2027-01-04T21:00:00+01:00",
           "label": "18-21",
-          "icon": "partly",
-          "t": -1,
-          "rh": 76,
+          "icon": "cloud",
+          "t": 2,
+          "rh": 64,
           "uv": 0,
           "wind_kmh": 10,
-          "wind_dir": 46,
+          "wind_dir": 44,
           "precip_mm": 0.0,
           "drops": 0,
           "members_used": [
@@ -1482,12 +1305,12 @@
           "start": "2027-01-04T21:00:00+01:00",
           "end": "2027-01-05T00:00:00+01:00",
           "label": "21-00",
-          "icon": "partly",
+          "icon": "cloud",
           "t": -2,
-          "rh": 78,
+          "rh": 77,
           "uv": 0,
           "wind_kmh": 11,
-          "wind_dir": 47,
+          "wind_dir": 46,
           "precip_mm": 0.0,
           "drops": 0,
           "members_used": [
@@ -1509,8 +1332,8 @@
       "t_pm": 5,
       "rh_pm": 56,
       "uv_max": 2,
-      "wind_kmh": 10,
-      "wind_dir": 54,
+      "wind_kmh": 11,
+      "wind_dir": 46,
       "precip_mm": 0.0,
       "drops": 0,
       "blocks": [
@@ -1520,10 +1343,10 @@
           "label": "00-03",
           "icon": "cloud",
           "t": -2,
-          "rh": 74,
+          "rh": 75,
           "uv": 0,
-          "wind_kmh": 10,
-          "wind_dir": 54,
+          "wind_kmh": 11,
+          "wind_dir": 46,
           "precip_mm": 0.0,
           "drops": 0,
           "members_used": [
@@ -1543,8 +1366,8 @@
           "t": -2,
           "rh": 76,
           "uv": 0,
-          "wind_kmh": 10,
-          "wind_dir": 48,
+          "wind_kmh": 11,
+          "wind_dir": 50,
           "precip_mm": 0.0,
           "drops": 0,
           "members_used": [
@@ -1561,11 +1384,11 @@
           "end": "2027-01-05T09:00:00+01:00",
           "label": "06-09",
           "icon": "cloud",
-          "t": -1,
+          "t": -2,
           "rh": 74,
           "uv": 0,
-          "wind_kmh": 8,
-          "wind_dir": 54,
+          "wind_kmh": 9,
+          "wind_dir": 51,
           "precip_mm": 0.0,
           "drops": 0,
           "members_used": [
@@ -1585,8 +1408,8 @@
           "t": 2,
           "rh": 58,
           "uv": 1,
-          "wind_kmh": 4,
-          "wind_dir": 62,
+          "wind_kmh": 5,
+          "wind_dir": 48,
           "precip_mm": 0.0,
           "drops": 0,
           "members_used": [
@@ -1604,10 +1427,10 @@
           "label": "12-15",
           "icon": "cloud",
           "t": 5,
-          "rh": 48,
+          "rh": 47,
           "uv": 2,
-          "wind_kmh": 3,
-          "wind_dir": 232,
+          "wind_kmh": 2,
+          "wind_dir": 236,
           "precip_mm": 0.0,
           "drops": 0,
           "members_used": [
@@ -1625,10 +1448,10 @@
           "label": "15-18",
           "icon": "partly",
           "t": 2,
-          "rh": 64,
+          "rh": 63,
           "uv": 1,
-          "wind_kmh": 3,
-          "wind_dir": 90,
+          "wind_kmh": 2,
+          "wind_dir": 49,
           "precip_mm": 0.0,
           "drops": 0,
           "members_used": [
@@ -1649,7 +1472,7 @@
           "rh": 81,
           "uv": 0,
           "wind_kmh": 6,
-          "wind_dir": 46,
+          "wind_dir": 49,
           "precip_mm": 0.0,
           "drops": 0,
           "members_used": [
@@ -1665,13 +1488,196 @@
           "start": "2027-01-05T21:00:00+01:00",
           "end": "2027-01-06T00:00:00+01:00",
           "label": "21-00",
-          "icon": "partly",
+          "icon": "sun",
           "t": -3,
-          "rh": 81,
+          "rh": 82,
           "uv": 0,
           "wind_kmh": 8,
+          "wind_dir": 52,
+          "precip_mm": 0.0,
+          "drops": 0,
+          "members_used": [
+            "italia_meteo_arpae_icon_2i",
+            "icon_d2",
+            "icon_eu",
+            "ecmwf_ifs025",
+            "gfs_seamless",
+            "geosphere_arome_austria"
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2027-01-06",
+      "name": "SRE",
+      "icon": "partly",
+      "t_am": -4,
+      "t_pm": 7,
+      "rh_pm": 56,
+      "uv_max": 2,
+      "wind_kmh": 9,
+      "wind_dir": 51,
+      "precip_mm": -0.1,
+      "drops": 0,
+      "blocks": [
+        {
+          "start": "2027-01-06T00:00:00+01:00",
+          "end": "2027-01-06T03:00:00+01:00",
+          "label": "00-03",
+          "icon": "sun",
+          "t": -3,
+          "rh": 77,
+          "uv": 0,
+          "wind_kmh": 9,
           "wind_dir": 51,
           "precip_mm": 0.0,
+          "drops": 0,
+          "members_used": [
+            "italia_meteo_arpae_icon_2i",
+            "icon_d2",
+            "icon_eu",
+            "ecmwf_ifs025",
+            "gfs_seamless",
+            "geosphere_arome_austria"
+          ]
+        },
+        {
+          "start": "2027-01-06T03:00:00+01:00",
+          "end": "2027-01-06T06:00:00+01:00",
+          "label": "03-06",
+          "icon": "sun",
+          "t": -4,
+          "rh": 77,
+          "uv": 0,
+          "wind_kmh": 9,
+          "wind_dir": 51,
+          "precip_mm": 0.0,
+          "drops": 0,
+          "members_used": [
+            "italia_meteo_arpae_icon_2i",
+            "icon_d2",
+            "icon_eu",
+            "ecmwf_ifs025",
+            "gfs_seamless",
+            "geosphere_arome_austria"
+          ]
+        },
+        {
+          "start": "2027-01-06T06:00:00+01:00",
+          "end": "2027-01-06T09:00:00+01:00",
+          "label": "06-09",
+          "icon": "sun",
+          "t": -3,
+          "rh": 75,
+          "uv": 0,
+          "wind_kmh": 9,
+          "wind_dir": 54,
+          "precip_mm": 0.0,
+          "drops": 0,
+          "members_used": [
+            "italia_meteo_arpae_icon_2i",
+            "icon_d2",
+            "icon_eu",
+            "ecmwf_ifs025",
+            "gfs_seamless",
+            "geosphere_arome_austria"
+          ]
+        },
+        {
+          "start": "2027-01-06T09:00:00+01:00",
+          "end": "2027-01-06T12:00:00+01:00",
+          "label": "09-12",
+          "icon": "sun",
+          "t": 3,
+          "rh": 59,
+          "uv": 1,
+          "wind_kmh": 5,
+          "wind_dir": 52,
+          "precip_mm": 0.0,
+          "drops": 0,
+          "members_used": [
+            "italia_meteo_arpae_icon_2i",
+            "icon_d2",
+            "icon_eu",
+            "ecmwf_ifs025",
+            "gfs_seamless",
+            "geosphere_arome_austria"
+          ]
+        },
+        {
+          "start": "2027-01-06T12:00:00+01:00",
+          "end": "2027-01-06T15:00:00+01:00",
+          "label": "12-15",
+          "icon": "sun",
+          "t": 7,
+          "rh": 47,
+          "uv": 2,
+          "wind_kmh": 1,
+          "wind_dir": 338,
+          "precip_mm": 0.0,
+          "drops": 0,
+          "members_used": [
+            "italia_meteo_arpae_icon_2i",
+            "icon_d2",
+            "icon_eu",
+            "ecmwf_ifs025",
+            "gfs_seamless",
+            "geosphere_arome_austria"
+          ]
+        },
+        {
+          "start": "2027-01-06T15:00:00+01:00",
+          "end": "2027-01-06T18:00:00+01:00",
+          "label": "15-18",
+          "icon": "sun",
+          "t": 4,
+          "rh": 62,
+          "uv": 1,
+          "wind_kmh": 2,
+          "wind_dir": 34,
+          "precip_mm": 0.0,
+          "drops": 0,
+          "members_used": [
+            "italia_meteo_arpae_icon_2i",
+            "icon_d2",
+            "icon_eu",
+            "ecmwf_ifs025",
+            "gfs_seamless",
+            "geosphere_arome_austria"
+          ]
+        },
+        {
+          "start": "2027-01-06T18:00:00+01:00",
+          "end": "2027-01-06T21:00:00+01:00",
+          "label": "18-21",
+          "icon": "partly",
+          "t": 0,
+          "rh": 80,
+          "uv": 0,
+          "wind_kmh": 6,
+          "wind_dir": 56,
+          "precip_mm": -0.1,
+          "drops": 0,
+          "members_used": [
+            "italia_meteo_arpae_icon_2i",
+            "icon_d2",
+            "icon_eu",
+            "ecmwf_ifs025",
+            "gfs_seamless",
+            "geosphere_arome_austria"
+          ]
+        },
+        {
+          "start": "2027-01-06T21:00:00+01:00",
+          "end": "2027-01-07T00:00:00+01:00",
+          "label": "21-00",
+          "icon": "cloud",
+          "t": -1,
+          "rh": 81,
+          "uv": 0,
+          "wind_kmh": 6,
+          "wind_dir": 57,
+          "precip_mm": -0.1,
           "drops": 0,
           "members_used": [
             "italia_meteo_arpae_icon_2i",

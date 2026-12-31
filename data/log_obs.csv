@@ -34129,3 +34129,7 @@ obs_time,station,network,variable,value
 2026-12-31T13:00:00,CAPRIVA,fvg,wind_speed_10m,8.0
 2026-12-31T13:00:00,CORMONS,fvg,temperature_2m,10.3
 2026-12-31T13:00:00,CORMONS,fvg,wind_speed_10m,5.0
+2026-12-31T13:00:00,CAPRIVA,fvg,temperature_2m,10.5
+2026-12-31T13:00:00,CAPRIVA,fvg,wind_speed_10m,8.0
+2026-12-31T13:00:00,CORMONS,fvg,temperature_2m,10.3
+2026-12-31T13:00:00,CORMONS,fvg,wind_speed_10m,5.0

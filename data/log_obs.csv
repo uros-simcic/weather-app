@@ -36239,3 +36239,7 @@ obs_time,station,network,variable,value
 2027-01-01T22:00:00,CAPRIVA,fvg,wind_speed_10m,5.0
 2027-01-01T22:00:00,CORMONS,fvg,temperature_2m,6.4
 2027-01-01T22:00:00,CORMONS,fvg,wind_speed_10m,5.0
+2027-01-01T22:00:00,CAPRIVA,fvg,temperature_2m,6.0
+2027-01-01T22:00:00,CAPRIVA,fvg,wind_speed_10m,5.0
+2027-01-01T22:00:00,CORMONS,fvg,temperature_2m,6.4
+2027-01-01T22:00:00,CORMONS,fvg,wind_speed_10m,5.0

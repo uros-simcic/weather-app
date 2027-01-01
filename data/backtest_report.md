@@ -12,22 +12,22 @@ Every row below is `unknown-horizon`: Open-Meteo's historical archive returns on
 
 | lead_bucket | n | mae_italia_meteo_arpae_icon_2i | mae_icon_d2 | mae_icon_eu | mae_ecmwf_ifs025 | mae_gfs_seamless | mae_geosphere_arome_austria | mae_equal_weight_mean | mae_weighted_mean_p1 | mae_weighted_mean_p2 | mae_weighted_mean_p3 | mae_lightgbm_blend | ships |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| unknown-horizon | 2040 | 0.996 | 1.091 | 0.884 | 0.408 | 0.988 | 1.659 | 0.664 | 0.578 | 0.493 | 0.432 | 0.424 | lightgbm_blend |
+| unknown-horizon | 2040 | 1.058 | 1.085 | 0.91 | 0.432 | 1.029 | 1.331 | 0.678 | 0.593 | 0.504 | 0.445 | 0.448 | weighted_mean_p3 |
 
 ## relative_humidity_2m
 
 | lead_bucket | n | mae_italia_meteo_arpae_icon_2i | mae_icon_d2 | mae_icon_eu | mae_ecmwf_ifs025 | mae_gfs_seamless | mae_geosphere_arome_austria | mae_equal_weight_mean | mae_weighted_mean_p1 | mae_weighted_mean_p2 | mae_weighted_mean_p3 | mae_lightgbm_blend | ships |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| unknown-horizon | 2040 | 7.377 | 7.237 | 5.786 | 2.608 | 6.513 | 10.587 | 4.511 | 3.866 | 3.206 | 2.763 | 2.697 | lightgbm_blend |
+| unknown-horizon | 2040 | 7.402 | 6.838 | 5.109 | 2.493 | 6.45 | 8.747 | 4.076 | 3.467 | 2.86 | 2.493 | 2.337 | lightgbm_blend |
 
 ## wind_speed_10m
 
 | lead_bucket | n | mae_italia_meteo_arpae_icon_2i | mae_icon_d2 | mae_icon_eu | mae_ecmwf_ifs025 | mae_gfs_seamless | mae_geosphere_arome_austria | mae_equal_weight_mean | mae_weighted_mean_p1 | mae_weighted_mean_p2 | mae_weighted_mean_p3 | mae_lightgbm_blend | ships |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| unknown-horizon | 2040 | 3.075 | 2.83 | 3.202 | 2.496 | 2.939 | 2.947 | 1.956 | 1.811 | 1.683 | 1.629 | 1.632 | weighted_mean_p3 |
+| unknown-horizon | 2040 | 3.219 | 2.98 | 3.931 | 2.429 | 2.976 | 3.01 | 2.18 | 1.987 | 1.805 | 1.685 | 1.569 | lightgbm_blend |
 
 ## precipitation
 
 | lead_bucket | n | mae_italia_meteo_arpae_icon_2i | mae_icon_d2 | mae_icon_eu | mae_ecmwf_ifs025 | mae_gfs_seamless | mae_geosphere_arome_austria | mae_equal_weight_mean | mae_weighted_mean_p1 | mae_weighted_mean_p2 | mae_weighted_mean_p3 | mae_lightgbm_blend | ships |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| unknown-horizon | 2040 | 0.295 | 0.233 | 0.243 | 0.122 | 0.235 | 0.265 | 0.172 | 0.159 | 0.146 | 0.135 | 0.137 | weighted_mean_p3 |
+| unknown-horizon | 2040 | 0.208 | 0.181 | 0.177 | 0.108 | 0.184 | 0.161 | 0.133 | 0.123 | 0.114 | 0.109 | 0.117 | weighted_mean_p3 |

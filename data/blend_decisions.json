@@ -1,38 +1,38 @@
 {
-  "temperature_2m|unknown-horizon": "lightgbm_blend",
+  "temperature_2m|unknown-horizon": "weighted_mean_p3",
   "temperature_2m|member_mae": {
-    "italia_meteo_arpae_icon_2i": 1.0916,
-    "icon_d2": 1.0849,
-    "icon_eu": 0.9508,
-    "ecmwf_ifs025": 0.5268,
-    "gfs_seamless": 1.2659,
-    "geosphere_arome_austria": 1.6103
+    "italia_meteo_arpae_icon_2i": 1.1066,
+    "icon_d2": 1.106,
+    "icon_eu": 0.9676,
+    "ecmwf_ifs025": 0.5257,
+    "gfs_seamless": 1.2796,
+    "geosphere_arome_austria": 1.6651
   },
   "relative_humidity_2m|unknown-horizon": "lightgbm_blend",
   "relative_humidity_2m|member_mae": {
-    "italia_meteo_arpae_icon_2i": 8.395,
-    "icon_d2": 7.8934,
-    "icon_eu": 6.3941,
-    "ecmwf_ifs025": 3.3982,
-    "gfs_seamless": 8.152,
-    "geosphere_arome_austria": 9.9148
+    "italia_meteo_arpae_icon_2i": 8.4768,
+    "icon_d2": 7.9655,
+    "icon_eu": 6.5125,
+    "ecmwf_ifs025": 3.3711,
+    "gfs_seamless": 8.0844,
+    "geosphere_arome_austria": 10.2854
   },
-  "wind_speed_10m|unknown-horizon": "weighted_mean_p3",
+  "wind_speed_10m|unknown-horizon": "lightgbm_blend",
   "wind_speed_10m|member_mae": {
-    "italia_meteo_arpae_icon_2i": 3.084,
-    "icon_d2": 2.8484,
-    "icon_eu": 3.115,
-    "ecmwf_ifs025": 1.9137,
-    "gfs_seamless": 3.1031,
-    "geosphere_arome_austria": 3.1188
+    "italia_meteo_arpae_icon_2i": 3.0323,
+    "icon_d2": 2.7857,
+    "icon_eu": 3.0699,
+    "ecmwf_ifs025": 1.9093,
+    "gfs_seamless": 3.0343,
+    "geosphere_arome_austria": 3.0828
   },
   "precipitation|unknown-horizon": "weighted_mean_p3",
   "precipitation|member_mae": {
-    "italia_meteo_arpae_icon_2i": 0.1826,
-    "icon_d2": 0.1705,
-    "icon_eu": 0.1324,
-    "ecmwf_ifs025": 0.0892,
-    "gfs_seamless": 0.1555,
-    "geosphere_arome_austria": 0.1956
+    "italia_meteo_arpae_icon_2i": 0.1909,
+    "icon_d2": 0.1676,
+    "icon_eu": 0.1429,
+    "ecmwf_ifs025": 0.0863,
+    "gfs_seamless": 0.1623,
+    "geosphere_arome_austria": 0.2215
   }
 }

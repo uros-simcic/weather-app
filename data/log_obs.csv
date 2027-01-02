@@ -37249,3 +37249,13 @@ obs_time,station,network,variable,value
 2027-01-02T15:00:00,CAPRIVA,fvg,wind_speed_10m,10.0
 2027-01-02T15:00:00,CORMONS,fvg,temperature_2m,7.8
 2027-01-02T15:00:00,CORMONS,fvg,wind_speed_10m,7.0
+2027-01-02T16:00:00,NOVA_GORICA,arso,temperature_2m,8.9
+2027-01-02T16:00:00,NOVA_GORICA,arso,relative_humidity_2m,98.0
+2027-01-02T16:00:00,NOVA_GORICA,arso,wind_speed_10m,5.0
+2027-01-02T16:00:00,NOVA_GORICA,arso,wind_direction_10m,173.0
+2027-01-02T16:00:00,NOVA_GORICA,arso,precipitation_10min,1.85
+2027-01-02T16:00:00,NOVA_GORICA,arso,precipitation_12h,42.57
+2027-01-02T15:00:00,CAPRIVA,fvg,temperature_2m,7.4
+2027-01-02T15:00:00,CAPRIVA,fvg,wind_speed_10m,10.0
+2027-01-02T15:00:00,CORMONS,fvg,temperature_2m,7.8
+2027-01-02T15:00:00,CORMONS,fvg,wind_speed_10m,7.0

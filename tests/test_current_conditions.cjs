@@ -9,11 +9,12 @@ function test(name, run) { tests.push({ name, run }); }
 // its timers or making network requests. Drawing is captured at renderTopRow.
 const source = fs.readFileSync(path.join(__dirname, '../docs/app.js'), 'utf8')
   .replace(/^import .*;$/m, '').replace(/^init\(\);$/m, '');
-function app() {
+function app(testHail = false) {
   const context = vm.createContext({ console: { error() {} } });
   vm.runInContext(source, context);
+  if (!testHail) context.renderHailPill = () => {};
   vm.runInContext(`
-    renderHeader = renderStaleBanner = renderWeekRow = renderHailPill =
+    renderHeader = renderStaleBanner = renderWeekRow =
       renderLinks = renderPanels = () => {};
     paint = async () => {};
     renderTopRow = (forecast, now) => { globalThis.rendered = now; };
@@ -92,6 +93,37 @@ test('an invalid publication time and no current forecast block render no curren
     { measured_at: 'bad', t: 10, source: 'stations' } });
   await ctx.loadAndRender();
   assert.equal(ctx.rendered, null);
+});
+
+test('hail has its own freshness clock and never defaults to zero', async () => {
+  const ctx = app(true);
+  const pill = { classList: { remove() {}, add() {} } };
+  ctx.document = { getElementById: () => pill };
+  let expire;
+  ctx.clearTimeout = () => { expire = null; };
+  ctx.setTimeout = (fn) => { expire = fn; };
+  const clock = 1800000000000;
+  vm.runInContext('Date.now = () => 1800000000000', ctx);
+  const reading = (status, age) => ({ status, observed_at: new Date(clock - age).toISOString() });
+  const missing = 'Verjetnost toče: ni podatka';
+  for (const [level, status] of ['none', 'low', 'medium', 'high'].entries()) {
+    ctx.renderHailPill(reading(status, 3600000));
+    assert.equal(pill.textContent, 'Verjetnost toče: ' + level + '/3');
+    expire();
+    assert.equal(pill.textContent, missing);
+  }
+  for (const hail of [null, {}, { status: 'none' }, reading('none', 3600001),
+    reading('high', -1), reading('unknown', 0), reading('constructor', 0)]) {
+    ctx.renderHailPill(hail);
+    assert.equal(pill.textContent, missing);
+  }
+  const block = { start: new Date(clock - 1).toISOString(), end: new Date(clock + 1).toISOString() };
+  for (const blocks of [[block], []]) {
+    ctx.renderHailPill(reading('high', 0));
+    ctx.fetchJson = async (name) => name === 'forecast.json' ? { value: { blocks } } : { error: 'offline' };
+    await ctx.loadAndRender();
+    assert.equal(pill.textContent, missing);
+  }
 });
 
 (async () => {

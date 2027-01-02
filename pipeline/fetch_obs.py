@@ -27,6 +27,7 @@ from config import (
     WU_PWS_NAME, WU_PWS_STATION, WU_PWS_URL,
 )
 from features import wmo_to_icon
+from fetch_hail import read_now, recent_hail
 from om_http import get_json
 from safe_write import write_json
 
@@ -371,11 +372,9 @@ def current_hour_icon_uv(now_dt):
     return "cloud", 0
 
 
-def _recent_station_output(now_dt):
+def _recent_station_output(now_dt, prior):
     """Retain a complete observation only inside the station freshness window."""
     try:
-        with open(NOW_PATH) as handle:
-            prior = json.load(handle)
         if prior["source"] != "stations":
             return False
         for field, variable in (("t", "temperature_2m"), ("rh", "relative_humidity_2m")):
@@ -394,9 +393,15 @@ def _recent_station_output(now_dt):
 
 
 def write_now_json(now_dt, zdaj, stations_used, hourly=None, *, observed_at=None):
+    prior = read_now(NOW_PATH)
+    hail = recent_hail(now_dt.replace(tzinfo=ZoneInfo(TIMEZONE)).astimezone(timezone.utc),
+                       prior.get("hail"))
     if (not stations_used or observed_at is None or
             zdaj.get("temperature_2m") is None or zdaj.get("relative_humidity_2m") is None):
-        if _recent_station_output(now_dt):
+        if _recent_station_output(now_dt, prior):
+            if prior.get("hail") != hail:
+                prior["hail"] = hail
+                write_json(NOW_PATH, prior, indent=2)
             print("Keeping the last recent station reading and its original times", file=sys.stderr)
             return
     icon, uv = None, None
@@ -431,7 +436,7 @@ def write_now_json(now_dt, zdaj, stations_used, hourly=None, *, observed_at=None
         "icon": icon, "uv": uv,
         "source": "stations" if stations_used else "model_fallback",
         "stations_used": stations_used,
-        "hail": {"status": "none"},  # fetch_hail.py updates this key afterward
+        "hail": hail,
     }
     os.makedirs(SITE_DIR, exist_ok=True)
     write_json(NOW_PATH, payload, indent=2)

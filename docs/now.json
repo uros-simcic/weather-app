@@ -1,15 +1,17 @@
 {
-  "measured_at": "2027-01-02T04:41:00+01:00",
-  "observed_at": "2027-01-02T04:30:00+01:00",
-  "t": 8.2,
+  "measured_at": "2027-01-02T04:53:00+01:00",
+  "observed_at": "2027-01-02T04:40:00+01:00",
+  "t": 7.9,
   "rh": 95.0,
-  "wind_kmh": 5.0,
-  "wind_dir": 312.0,
+  "wind_kmh": 3.5,
+  "wind_dir": 247.0,
   "icon": "rain",
   "uv": 0,
   "source": "stations",
   "stations_used": [
-    "NOVA_GORICA"
+    "BILJE",
+    "NOVA_GORICA",
+    "VEDRIJAN"
   ],
   "hail": {
     "status": "none"

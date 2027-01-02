@@ -1,6 +1,6 @@
 // ?v= must match the modulepreload href in index.html exactly, or the browser
 // preloads one URL and then imports another. Bump it with the others there.
-import { CROSS_CHECK_LINKS, RADAR_ANIM_URL, SATELLITE_ANIM_URL } from './config.js?v=19';
+import { CROSS_CHECK_LINKS, RADAR_ANIM_URL, SATELLITE_ANIM_URL } from './config.js?v=21';
 
 const ICON_WHITELIST = new Set(['sun', 'partly', 'cloud', 'fog', 'rain', 'snow', 'storm']);
 const HAIL_LEVELS = { none: 0, low: 1, medium: 2, high: 3 };
@@ -11,7 +11,7 @@ const SVGNS = 'http://www.w3.org/2000/svg';
 const DAY_NAMES = ['NED', 'PON', 'TOR', 'SRE', 'ČET', 'PET', 'SOB'];
 // One number for every cached asset — bump this and the three ?v= in
 // index.html together, so a deploy can never serve new markup with old code.
-const ICONS_VERSION = '19';
+const ICONS_VERSION = '21';
 
 // null = default "today" view (zdaj + today's remaining blocks). Otherwise a
 // day date string ("YYYY-MM-DD") whose hourly blocks fill the top row.
@@ -522,15 +522,24 @@ function renderWeekRow(forecast, now) {
   }
 }
 
-function renderHailPill(now) {
+const HAIL_MAX_AGE_MS = 60 * 60 * 1000;
+let hailExpiry;
+function renderHailPill(hail) {
+  clearTimeout(hailExpiry);
   const pill = document.getElementById('hail-pill');
-  const rawStatus = (now.hail && now.hail.status) || 'none';
-  const level = HAIL_LEVELS[rawStatus] ?? 0;
+  const stamp = hail?.observed_at;
+  const observed = typeof stamp === 'string' && /(?:Z|[+-]\d{2}:\d{2})$/.test(stamp)
+    ? Date.parse(stamp) : NaN;
+  const age = Date.now() - observed;
+  const valid = age >= 0 && age <= HAIL_MAX_AGE_MS && typeof hail.status === 'string'
+    && Object.hasOwn(HAIL_LEVELS, hail.status);
+  const level = valid ? HAIL_LEVELS[hail.status] : null;
   const tier = level >= 3 ? 'high' : level >= 2 ? 'medium' : 'low';
   pill.classList.remove('hail-pill--low', 'hail-pill--medium', 'hail-pill--high');
   pill.classList.add('hail-pill--' + tier);
-  pill.textContent = 'Verjetnost toče: ' + level + '/3';
+  pill.textContent = 'Verjetnost toče: ' + (valid ? level + '/3' : 'ni podatka');
   pill.hidden = false;
+  if (valid) hailExpiry = setTimeout(() => renderHailPill(null), HAIL_MAX_AGE_MS - age + 1);
 }
 
 function renderLinks() {
@@ -656,7 +665,7 @@ function nowFromForecastFallback(forecast) {
   if (!block) return null;
   return {
     t: block.t, rh: block.rh, wind_kmh: block.wind_kmh, wind_dir: block.wind_dir,
-    icon: block.icon, uv: block.uv, hail: { status: 'none' },
+    icon: block.icon, uv: block.uv,
     source: 'model_fallback',
   };
 }
@@ -692,9 +701,9 @@ async function loadAndRender() {
   renderStaleBanner(forecast);
   await paint();
 
+  const nowResult = await nowPromise;
   let now;
   try {
-    const nowResult = await nowPromise;
     if (nowResult.error) throw nowResult.error;
     now = nowResult.value;
     if (now == null || typeof now.t !== 'number') throw new Error('now.json missing expected fields');
@@ -715,7 +724,7 @@ async function loadAndRender() {
   await paint();
   renderWeekRow(forecast, now);
   await paint();
-  if (now) renderHailPill(now);
+  renderHailPill(nowResult.value?.hail);
   renderLinks();
   await paint();
   // Radar and satellite are live loops: refresh them with the data, or a page
